@@ -25,6 +25,56 @@ export function AuthProvider({ children }) {
   const [profile, setProfile] = useState(null);
   const [loading, setLoading] = useState(true);
 
+  async function ensureUserProfile(firebaseUser) {
+    if (!firebaseUser || !db) return null;
+    const userRef = doc(db, 'users', firebaseUser.uid);
+    try {
+      const snap = await getDoc(userRef);
+      if (snap.exists()) {
+        const existing = { id: snap.id, ...snap.data() };
+        setProfile(existing);
+        return existing;
+      }
+      const newProfile = {
+        uid: firebaseUser.uid,
+        name: firebaseUser.displayName || 'Yebaz Customer',
+        email: firebaseUser.email || '',
+        phone: '',
+        role: 'customer',
+        addresses: [],
+        createdAt: serverTimestamp(),
+        updatedAt: serverTimestamp()
+      };
+      await setDoc(userRef, newProfile);
+      const localProfile = { ...newProfile, createdAt: new Date(), updatedAt: new Date() };
+      setProfile(localProfile);
+      return localProfile;
+    } catch (err) {
+      // If another auth listener just created the doc concurrently, re-read it instead of failing
+      try {
+        const retrySnap = await getDoc(userRef);
+        if (retrySnap.exists()) {
+          const existing = { id: retrySnap.id, ...retrySnap.data() };
+          setProfile(existing);
+          return existing;
+        }
+      } catch {
+        // ignore retry error
+      }
+      console.warn('Could not load/create user profile:', err.message);
+      const fallback = {
+        uid: firebaseUser.uid,
+        name: firebaseUser.displayName || 'Yebaz Customer',
+        email: firebaseUser.email || '',
+        phone: '',
+        role: 'customer',
+        addresses: []
+      };
+      setProfile(fallback);
+      return fallback;
+    }
+  }
+
   useEffect(() => {
     if (!isFirebaseConfigured || !auth) {
       try {
@@ -44,35 +94,7 @@ export function AuthProvider({ children }) {
     const unsubscribe = onAuthStateChanged(auth, async (firebaseUser) => {
       setUser(firebaseUser);
       if (firebaseUser && db) {
-        try {
-          const userRef = doc(db, 'users', firebaseUser.uid);
-          const snap = await getDoc(userRef);
-          if (snap.exists()) {
-            setProfile({ id: snap.id, ...snap.data() });
-          } else {
-            const newProfile = {
-              uid: firebaseUser.uid,
-              name: firebaseUser.displayName || 'Yebaz Customer',
-              email: firebaseUser.email || '',
-              phone: '',
-              role: 'customer',
-              addresses: [],
-              createdAt: serverTimestamp(),
-              updatedAt: serverTimestamp()
-            };
-            await setDoc(userRef, newProfile);
-            setProfile({ ...newProfile, createdAt: new Date(), updatedAt: new Date() });
-          }
-        } catch (err) {
-          console.warn('Could not load user profile:', err.message);
-          setProfile({
-            uid: firebaseUser.uid,
-            name: firebaseUser.displayName || 'Yebaz Customer',
-            email: firebaseUser.email || '',
-            role: 'customer',
-            addresses: []
-          });
-        }
+        await ensureUserProfile(firebaseUser);
       } else {
         setProfile(null);
       }
@@ -154,22 +176,8 @@ export function AuthProvider({ children }) {
       return demo;
     }
     const cred = await signInWithPopup(auth, googleProvider);
-    const userRef = doc(db, 'users', cred.user.uid);
-    const snap = await getDoc(userRef);
-    if (!snap.exists()) {
-      const data = {
-        uid: cred.user.uid,
-        name: cred.user.displayName || 'Yebaz Customer',
-        email: cred.user.email || '',
-        phone: '',
-        role: 'customer',
-        addresses: [],
-        createdAt: serverTimestamp(),
-        updatedAt: serverTimestamp()
-      };
-      await setDoc(userRef, data);
-      setProfile({ ...data, createdAt: new Date(), updatedAt: new Date() });
-    }
+    setUser(cred.user);
+    await ensureUserProfile(cred.user);
     return cred.user;
   }
 
