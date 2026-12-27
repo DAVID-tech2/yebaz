@@ -1097,7 +1097,7 @@ export default function Admin() {
                       category: 'Style Guide',
                       excerpt: '',
                       content: '',
-                      coverImage: '/images/shirts/ybz-sh-01.jpg',
+                      coverImage: '/images/shirts/ybz-sh-01.png',
                       author: 'Yebaz Editorial',
                       published: true
                     })

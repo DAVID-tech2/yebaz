@@ -79,7 +79,7 @@ export const defaultSettings = {
       primaryCtaLink: '/shop',
       secondaryCtaLabel: 'Visit Showroom',
       secondaryCtaLink: '/contact',
-      image: '/images/shirts/ybz-sh-01.jpg'
+      image: '/images/shirts/ybz-sh-01.png'
     },
     {
       id: 'slide-2',
@@ -91,7 +91,7 @@ export const defaultSettings = {
       primaryCtaLink: '/shop?category=Shirts',
       secondaryCtaLabel: 'View New Arrivals',
       secondaryCtaLink: '/shop?sort=newest',
-      image: '/images/shirts/ybz-sh-03.jpg'
+      image: '/images/shirts/ybz-sh-03.png'
     },
     {
       id: 'slide-3',
@@ -115,7 +115,7 @@ export const defaultSettings = {
       primaryCtaLink: '/shop?category=Footwear',
       secondaryCtaLabel: 'Size Guide',
       secondaryCtaLink: '/shop?category=Footwear',
-      image: '/images/footwear/ybz-fw-01.jpg'
+      image: '/images/footwear/ybz-fw-01.png'
     },
     {
       id: 'slide-5',
@@ -127,7 +127,7 @@ export const defaultSettings = {
       primaryCtaLink: '/shop?category=Accessories',
       secondaryCtaLabel: 'Shop Outerwear',
       secondaryCtaLink: '/shop?category=Sweaters%20%26%20Jackets',
-      image: '/images/sweaters-jackets/ybz-sj-01.jpg'
+      image: '/images/sweaters-jackets/ybz-sj-01.png'
     }
   ],
   promoBanners: [
@@ -138,7 +138,7 @@ export const defaultSettings = {
       description: 'Linen blends, oxfords, and modern checks built for everyday versatility.',
       ctaLabel: 'Shop Shirts',
       ctaLink: '/shop?category=Shirts',
-      image: '/images/shirts/ybz-sh-05.jpg'
+      image: '/images/shirts/ybz-sh-05.png'
     },
     {
       id: 'promo-2',
@@ -156,7 +156,7 @@ export const defaultSettings = {
       description: 'From pebbled penny loafers to sleek leather and suede runners.',
       ctaLabel: 'Shop Shoes',
       ctaLink: '/shop?category=Footwear',
-      image: '/images/footwear/ybz-fw-02.jpg'
+      image: '/images/footwear/ybz-fw-02.png'
     }
   ],
   about: {
@@ -165,8 +165,8 @@ export const defaultSettings = {
       'Yebaz is an independent men’s clothing destination located at Kooki Tower (opposite CPS), Level 4, Shop 417 in the heart of Kampala. We focus strictly on clean casual, smart-casual, and streetwear—no stiff formality, just well-made shirts, heavyweight tees, knitwear, crisp bottoms, versatile footwear, and everyday accessories.',
     mission:
       'To give Ugandan men straightforward access to dependable fits, honest UGX pricing, fast Kampala delivery, and direct human support—both online and in-store.',
-    showroomImagePrimary: '/images/shirts/ybz-sh-02.jpg',
-    showroomImageSecondary: '/images/footwear/ybz-fw-04.jpg'
+    showroomImagePrimary: '/images/shirts/ybz-sh-02.png',
+    showroomImageSecondary: '/images/footwear/ybz-fw-04.png'
   }
 };
 

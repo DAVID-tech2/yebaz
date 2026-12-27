@@ -15,7 +15,7 @@ export const seedBlog = [
 **3. Finish from the ground up:** Pebble-grain penny loafers elevate dark bottoms immediately, while suede runner sneakers keep off-duty fits modern.
 
 Stop by **Yebaz at Kooki Tower (opposite CPS), Level 4, Shop 417** to try on fits in person and build your rotation.`,
-    coverImage: '/images/shirts/ybz-sh-01.jpg',
+    coverImage: '/images/shirts/ybz-sh-01.png',
     author: 'Yebaz Editorial',
     published: true,
     publishedAt: '2026-12-01T09:00:00Z'
@@ -54,7 +54,7 @@ Need sizing or fabric care advice? Message us anytime on WhatsApp at **+256 789 
 **Leather & Suede Runner Sneakers:** Built for travel days, weekend errands, creative studios, and relaxed streetwear. Style them with heavyweight tees, camp-collar shirts, or clean shorts.
 
 **Fit Tip:** Yebaz footwear follows standard **EU 40–45** sizing. Check our Size Guide modal on any product page before ordering.`,
-    coverImage: '/images/footwear/ybz-fw-01.jpg',
+    coverImage: '/images/footwear/ybz-fw-01.png',
     author: 'Yebaz Editorial',
     published: true,
     publishedAt: '2026-12-15T12:00:00Z'
@@ -73,7 +73,7 @@ Need sizing or fabric care advice? Message us anytime on WhatsApp at **+256 789 
 - Top it off with a minimal **cap or leather belt** to pull the outfit together.
 
 Browse our **Sweaters & Jackets** drop online with same-day Kampala delivery available.`,
-    coverImage: '/images/sweaters-jackets/ybz-sj-01.jpg',
+    coverImage: '/images/sweaters-jackets/ybz-sj-01.png',
     author: 'Yebaz Editorial',
     published: true,
     publishedAt: '2026-12-20T14:00:00Z'
