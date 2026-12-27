@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: yebaz-menswear-api
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 5000
+      - key: FRONTEND_ORIGIN
+        value: https://yebazug.web.app,https://yebazug.firebaseapp.com,http://localhost:5173
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: IMAGEKIT_PUBLIC_KEY
+        value: public_Z4rDjQxJ4Vb7VZDgIvI0scL0CTQ=
+      - key: IMAGEKIT_PRIVATE_KEY
+        sync: false
+      - key: IMAGEKIT_URL_ENDPOINT
+        value: https://ik.imagekit.io/gnl3sp2hb
+      - key: FIREBASE_SERVICE_ACCOUNT_JSON
+        sync: false

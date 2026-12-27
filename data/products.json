@@ -1,0 +1,3475 @@
+[
+  {
+    "id": "YBZ-BT-01",
+    "sku": "YBZ-BT-101",
+    "name": "Linen and Hemp Camp Collar Shirt, Chest Pocket, Short Sleeve",
+    "category": "Bottoms",
+    "subcategory": "Shorts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 9,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Brown",
+        "hex": "#8B4513"
+      },
+      {
+        "name": "Beige",
+        "hex": "#F5F5DC"
+      },
+      {
+        "name": "Olive",
+        "hex": "#808000"
+      },
+      {
+        "name": "Light Blue",
+        "hex": "#AEE3F4"
+      },
+      {
+        "name": "Purple",
+        "hex": "#800080"
+      }
+    ],
+    "description": "Linen and Hemp Camp Collar Shirt, Chest Pocket, Short Sleeve. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/linen-and-hemp-camp-collar-shirt-chest-pocket-short-sleeve",
+    "image_urls": [
+      "/images/bottoms/ybz-bt-01.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/6aiYL9_Y.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-01",
+    "sku": "YBZ-SH-101",
+    "name": "Hemp Shirt, Chest Pocket, Long Sleeve",
+    "category": "Shirts",
+    "subcategory": "Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 9,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#000080"
+      },
+      {
+        "name": "Olive",
+        "hex": "#808000"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Taupe",
+        "hex": "#8B8589"
+      },
+      {
+        "name": "Beige",
+        "hex": "#F5F5DC"
+      }
+    ],
+    "description": "Hemp Shirt, Chest Pocket, Long Sleeve. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/navy-hemp-blend-shirt-chest-pocket-long-sleeve",
+    "image_urls": [
+      "/images/shirts/ybz-sh-01.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/Z3TsBqQS.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-02",
+    "sku": "YBZ-SH-102",
+    "name": "Linen Miracle Tailored Fit Linen Shirt, Long Sleeve",
+    "category": "Shirts",
+    "subcategory": "Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 10,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#0000FF"
+      }
+    ],
+    "description": "Linen Miracle Tailored Fit Linen Shirt, Long Sleeve. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/linen-miracle-tailored-fit-linen-shirt-long-sleeve",
+    "image_urls": [
+      "/images/shirts/ybz-sh-02.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/HwzrUmtk.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-03",
+    "sku": "YBZ-SH-103",
+    "name": "Light Blue Fine Stripe Linen Shirt, Chest Pocket, Long Sleeve",
+    "category": "Shirts",
+    "subcategory": "Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 11,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Light Blue",
+        "hex": "#AEE3F4"
+      }
+    ],
+    "description": "Light Blue Fine Stripe Linen Shirt, Chest Pocket, Long Sleeve. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/light-blue-fine-stripe-linen-shirt-chest-pocket-long-sleeve",
+    "image_urls": [
+      "/images/shirts/ybz-sh-03.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/QdE-2Yv_.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-BT-02",
+    "sku": "YBZ-BT-102",
+    "name": "Large Gingham Twill Shirt, Short Sleeve",
+    "category": "Bottoms",
+    "subcategory": "Shorts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 10,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#000080"
+      },
+      {
+        "name": "Green",
+        "hex": "#008000"
+      }
+    ],
+    "description": "Large Gingham Twill Shirt, Short Sleeve. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/large-gingham-twill-shirt-long-sleeve",
+    "image_urls": [
+      "/images/bottoms/ybz-bt-02.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/hA3jnD1c.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-BT-03",
+    "sku": "YBZ-BT-103",
+    "name": "Gingham Check Shirt, Fitted, Short Sleeve",
+    "category": "Bottoms",
+    "subcategory": "Shorts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 11,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#800080"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      {
+        "name": "Navy",
+        "hex": "#000080"
+      },
+      {
+        "name": "Blue",
+        "hex": "#0000FF"
+      },
+      {
+        "name": "Pink",
+        "hex": "#FFC0CB"
+      }
+    ],
+    "description": "Gingham Check Shirt, Fitted, Short Sleeve. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/gingham-check-shirt-fitted-long-sleeve",
+    "image_urls": [
+      "/images/bottoms/ybz-bt-03.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/Dwrn_F2X.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-04",
+    "sku": "YBZ-SH-104",
+    "name": "Feilin Green Plaid Flannel Shirt, Two Pockets",
+    "category": "Shirts",
+    "subcategory": "Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 12,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Green",
+        "hex": "#008000"
+      }
+    ],
+    "description": "Feilin Green Plaid Flannel Shirt, Two Pockets. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/feilin-green-plaid-flannel-shirt-two-pockets",
+    "image_urls": [
+      "/images/shirts/ybz-sh-04.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/XXNBd2NS.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-05",
+    "sku": "YBZ-SH-105",
+    "name": "Green Large Check Flannel Shirt, Chest Pocket",
+    "category": "Shirts",
+    "subcategory": "Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 13,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Green",
+        "hex": "#008000"
+      }
+    ],
+    "description": "Green Large Check Flannel Shirt, Chest Pocket. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/green-large-check-flannel-shirt-chest-pocket",
+    "image_urls": [
+      "/images/shirts/ybz-sh-05.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/02G8bNKH.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-06",
+    "sku": "YBZ-SH-106",
+    "name": "Khaki Twill Utility Shirt, Two Pleated Pockets",
+    "category": "Shirts",
+    "subcategory": "Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 14,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Taupe",
+        "hex": "#8B8589"
+      }
+    ],
+    "description": "Khaki Twill Utility Shirt, Two Pleated Pockets. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/khaki-twill-utility-shirt-two-pleated-pockets",
+    "image_urls": [
+      "/images/shirts/ybz-sh-06.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/x4mgvfAt.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-07",
+    "sku": "YBZ-SH-107",
+    "name": "Snap-Button Ripstop Overshirt",
+    "category": "Shirts",
+    "subcategory": "Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 15,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Beige",
+        "hex": "#F5F5DC"
+      },
+      {
+        "name": "Light Grey",
+        "hex": "#E0E0E0"
+      }
+    ],
+    "description": "Snap-Button Ripstop Overshirt. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/snap-button-ripstop-overshirt",
+    "image_urls": [
+      "/images/shirts/ybz-sh-07.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/sZORUFD9.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-08",
+    "sku": "YBZ-SH-108",
+    "name": "George Corduroy Utility Shirt, Two Flap Pockets",
+    "category": "Shirts",
+    "subcategory": "Casual Shirts",
+    "priceUgx": 170000,
+    "regularPriceUgx": 170000,
+    "inStock": true,
+    "stock": 16,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#000080"
+      },
+      {
+        "name": "Olive",
+        "hex": "#808000"
+      }
+    ],
+    "description": "George Corduroy Utility Shirt, Two Flap Pockets. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/george-corduroy-utility-shirt-two-flap-pockets",
+    "image_urls": [
+      "/images/shirts/ybz-sh-08.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/h4RIyYZp.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-09",
+    "sku": "YBZ-SH-109",
+    "name": "Willbest Black Denim Button-Down Shirt, Contrast Stitching",
+    "category": "Shirts",
+    "subcategory": "Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 17,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Willbest Black Denim Button-Down Shirt, Contrast Stitching. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/willbest-black-denim-button-down-shirt-contrast-stitching",
+    "image_urls": [
+      "/images/shirts/ybz-sh-09.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/KAuF4Dk5.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-10",
+    "sku": "YBZ-SH-110",
+    "name": "Brown Gingham Shirt, Chest Pocket, Long Sleeve",
+    "category": "Shirts",
+    "subcategory": "Smart-Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 18,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Brown",
+        "hex": "#8B4513"
+      }
+    ],
+    "description": "Brown Gingham Shirt, Chest Pocket, Long Sleeve. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/brown-gingham-shirt-chest-pocket-long-sleeve",
+    "image_urls": [
+      "/images/shirts/ybz-sh-10.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/g3Miwc7p.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-11",
+    "sku": "YBZ-SH-111",
+    "name": "Blue and Grey Large Plaid Shirt, Long Sleeve",
+    "category": "Shirts",
+    "subcategory": "Smart-Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 19,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#0000FF"
+      }
+    ],
+    "description": "Blue and Grey Large Plaid Shirt, Long Sleeve. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/blue-and-grey-large-plaid-shirt-long-sleeve",
+    "image_urls": [
+      "/images/shirts/ybz-sh-11.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/vBfleTh2.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-12",
+    "sku": "YBZ-SH-112",
+    "name": "Plum and Grey Large Check Button-Down Shirt, Long Sleeve",
+    "category": "Shirts",
+    "subcategory": "Smart-Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 20,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#800080"
+      }
+    ],
+    "description": "Plum and Grey Large Check Button-Down Shirt, Long Sleeve. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/plum-and-grey-large-check-button-down-shirt-long-sleeve",
+    "image_urls": [
+      "/images/shirts/ybz-sh-12.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/WpSf_5rb.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-13",
+    "sku": "YBZ-SH-113",
+    "name": "Pink, Navy and White Check Shirt, Long Sleeve",
+    "category": "Shirts",
+    "subcategory": "Smart-Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 21,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#1E293B"
+      }
+    ],
+    "description": "Pink, Navy and White Check Shirt, Long Sleeve. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/teal-mint-and-navy-check-shirt-dark-buttons-long-sleeve",
+    "image_urls": [
+      "/images/shirts/ybz-sh-13.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/mc8TXUXS.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-14",
+    "sku": "YBZ-SH-114",
+    "name": "Blue and White Large Plaid Shirt, Cutaway Collar",
+    "category": "Shirts",
+    "subcategory": "Smart-Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 8,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#0000FF"
+      }
+    ],
+    "description": "Blue and White Large Plaid Shirt, Cutaway Collar. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/blue-and-white-large-plaid-shirt-cutaway-collar",
+    "image_urls": [
+      "/images/shirts/ybz-sh-14.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/mygd6rcp.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-15",
+    "sku": "YBZ-SH-115",
+    "name": "Purple and Navy Gingham Check Shirt, Dark Buttons, Long Sleeve",
+    "category": "Shirts",
+    "subcategory": "Smart-Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 9,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#800080"
+      }
+    ],
+    "description": "Purple and Navy Gingham Check Shirt, Dark Buttons, Long Sleeve. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/purple-and-navy-gingham-check-shirt-dark-buttons-long-sleeve",
+    "image_urls": [
+      "/images/shirts/ybz-sh-15.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/2kbcEMPN.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-16",
+    "sku": "YBZ-SH-116",
+    "name": "Purple and Navy Large Check Shirt, Cutaway Collar, Long Sleeve",
+    "category": "Shirts",
+    "subcategory": "Smart-Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 10,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#800080"
+      }
+    ],
+    "description": "Purple and Navy Large Check Shirt, Cutaway Collar, Long Sleeve. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/purple-and-navy-large-check-shirt-cutaway-collar-long-sleeve",
+    "image_urls": [
+      "/images/shirts/ybz-sh-16.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/Yh3Uyi87.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-17",
+    "sku": "YBZ-SH-117",
+    "name": "Light Blue Herringbone Shirt, White Contrast Collar, Long Sleeve",
+    "category": "Shirts",
+    "subcategory": "Smart-Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 11,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Light Blue",
+        "hex": "#AEE3F4"
+      }
+    ],
+    "description": "Light Blue Herringbone Shirt, White Contrast Collar, Long Sleeve. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/light-blue-herringbone-shirt-white-contrast-collar-long-sleeve",
+    "image_urls": [
+      "/images/shirts/ybz-sh-17.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/HXIwdoTN.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-18",
+    "sku": "YBZ-SH-118",
+    "name": "DOBB Blue and Green Plaid Shirt, Chest Pocket",
+    "category": "Shirts",
+    "subcategory": "Smart-Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 12,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#0000FF"
+      }
+    ],
+    "description": "DOBB Blue and Green Plaid Shirt, Chest Pocket. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/dobb-blue-and-green-plaid-shirt-chest-pocket",
+    "image_urls": [
+      "/images/shirts/ybz-sh-18.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/m0N32s1c.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-19",
+    "sku": "YBZ-SH-119",
+    "name": "Navy Pure Cotton Textured Shirt, Patterned Collar Band",
+    "category": "Shirts",
+    "subcategory": "Smart-Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 13,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#000080"
+      }
+    ],
+    "description": "Navy Pure Cotton Textured Shirt, Patterned Collar Band. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/navy-pure-cotton-textured-shirt-patterned-collar-band",
+    "image_urls": [
+      "/images/shirts/ybz-sh-19.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/NHrjM1Vu.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-20",
+    "sku": "YBZ-SH-120",
+    "name": "Charcoal Plain Shirt, Chest Pocket",
+    "category": "Shirts",
+    "subcategory": "Smart-Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 14,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#36454F"
+      }
+    ],
+    "description": "Charcoal Plain Shirt, Chest Pocket. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/charcoal-plain-shirt-chest-pocket",
+    "image_urls": [
+      "/images/shirts/ybz-sh-20.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/5WNFPI0D.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-21",
+    "sku": "YBZ-SH-121",
+    "name": "N.Premium Venezia Stripe Shirt",
+    "category": "Shirts",
+    "subcategory": "Smart-Casual Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": false,
+    "stock": 0,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "description": "N.Premium Venezia Stripe Shirt. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/npremium-venezia-stripe-shirt",
+    "image_urls": [
+      "/images/shirts/ybz-sh-21.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/yE5HfySr.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-PT-01",
+    "sku": "YBZ-PT-101",
+    "name": "White Oversized Crew Neck T-Shirt, Tonal Embroidered Logo Patch",
+    "category": "Polos & Tees",
+    "subcategory": "Tees & Polos",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 9,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "White Oversized Crew Neck T-Shirt, Tonal Embroidered Logo Patch. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/white-oversized-crew-neck-t-shirt-tonal-embroidered-logo-patch",
+    "image_urls": [
+      "/images/polos-tees/ybz-pt-01.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/BK5bs7Ir.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-PT-02",
+    "sku": "YBZ-PT-102",
+    "name": "Navy Heavyweight Crew Neck T-Shirt, Teal and Lilac Stripe",
+    "category": "Polos & Tees",
+    "subcategory": "Tees & Polos",
+    "priceUgx": 200000,
+    "regularPriceUgx": 200000,
+    "inStock": false,
+    "stock": 0,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#000080"
+      }
+    ],
+    "description": "Navy Heavyweight Crew Neck T-Shirt, Teal and Lilac Stripe. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/navy-heavyweight-crew-neck-t-shirt-teal-and-lilac-stripe",
+    "image_urls": [
+      "/images/polos-tees/ybz-pt-02.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/oH7ZCIgo.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-PT-03",
+    "sku": "YBZ-PT-103",
+    "name": "Bluedotstore Multi Fine Stripe T-Shirt, Circle Store Print",
+    "category": "Polos & Tees",
+    "subcategory": "Tees & Polos",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 11,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#800080"
+      },
+      {
+        "name": "Blue",
+        "hex": "#0000FF"
+      }
+    ],
+    "description": "Bluedotstore Multi Fine Stripe T-Shirt, Circle Store Print. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/bluedotstore-multi-fine-stripe-t-shirt-circle-store-print",
+    "image_urls": [
+      "/images/polos-tees/ybz-pt-03.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/1_mbtc16.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-PT-04",
+    "sku": "YBZ-PT-104",
+    "name": "Bluedotstore Fine Stripe T-Shirt, Circle Store Print",
+    "category": "Polos & Tees",
+    "subcategory": "Tees & Polos",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 12,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#FF0000"
+      }
+    ],
+    "description": "Bluedotstore Fine Stripe T-Shirt, Circle Store Print. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/bluedotstore-fine-stripe-t-shirt-circle-store-print",
+    "image_urls": [
+      "/images/polos-tees/ybz-pt-04.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/QSB2JZ2Z.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-PT-05",
+    "sku": "YBZ-PT-105",
+    "name": "Bread Denim Co Fine Stripe T-Shirt, Circle Store Print",
+    "category": "Polos & Tees",
+    "subcategory": "Tees & Polos",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 13,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#000080"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "description": "Bread Denim Co Fine Stripe T-Shirt, Circle Store Print. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/bread-denim-co-fine-stripe-t-shirt-circle-store-print",
+    "image_urls": [
+      "/images/polos-tees/ybz-pt-05.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/ryL1MR1I.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-PT-06",
+    "sku": "YBZ-PT-106",
+    "name": "Bread Denim Co Wide Rugby Stripe T-Shirt, Bluedot Studio Print",
+    "category": "Polos & Tees",
+    "subcategory": "Tees & Polos",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 14,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#FF0000"
+      },
+      {
+        "name": "Green",
+        "hex": "#008000"
+      }
+    ],
+    "description": "Bread Denim Co Wide Rugby Stripe T-Shirt, Bluedot Studio Print. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/bread-denim-co-wide-rugby-stripe-t-shirt-bluedot-studio-print",
+    "image_urls": [
+      "/images/polos-tees/ybz-pt-06.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/yLbWM9l7.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-PT-07",
+    "sku": "YBZ-PT-107",
+    "name": "Bluedotstore Stripe T-Shirt, Circle Store Print",
+    "category": "Polos & Tees",
+    "subcategory": "Tees & Polos",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 15,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#000080"
+      }
+    ],
+    "description": "Bluedotstore Stripe T-Shirt, Circle Store Print. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/bluedotstore-stripe-t-shirt-circle-store-print",
+    "image_urls": [
+      "/images/polos-tees/ybz-pt-07.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/kPljPcvD.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-PT-08",
+    "sku": "YBZ-PT-108",
+    "name": "Bread Denim Co Triple Stripe T-Shirt, Circle Store Print",
+    "category": "Polos & Tees",
+    "subcategory": "Tees & Polos",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 16,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Burgundy",
+        "hex": "#800020"
+      },
+      {
+        "name": "Blue",
+        "hex": "#0000FF"
+      }
+    ],
+    "description": "Bread Denim Co Triple Stripe T-Shirt, Circle Store Print. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/bread-denim-co-triple-stripe-t-shirt-circle-store-print",
+    "image_urls": [
+      "/images/polos-tees/ybz-pt-08.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/gAXDaX7G.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-PT-09",
+    "sku": "YBZ-PT-109",
+    "name": "Jifu Island Multi Stripe T-Shirt, Bear Embroidery",
+    "category": "Polos & Tees",
+    "subcategory": "Tees & Polos",
+    "priceUgx": 200000,
+    "regularPriceUgx": 200000,
+    "inStock": true,
+    "stock": 17,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#000080"
+      },
+      {
+        "name": "Cream",
+        "hex": "#FFFDD0"
+      }
+    ],
+    "description": "Jifu Island Multi Stripe T-Shirt, Bear Embroidery. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/jifu-island-multi-stripe-t-shirt-bear-embroidery",
+    "image_urls": [
+      "/images/polos-tees/ybz-pt-09.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/hH7y2wX8.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-PT-10",
+    "sku": "YBZ-PT-110",
+    "name": "Vintage Skier Print Crew Neck T-Shirt",
+    "category": "Polos & Tees",
+    "subcategory": "Tees & Polos",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 18,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Vintage Skier Print Crew Neck T-Shirt. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/vintage-skier-print-crew-neck-t-shirt",
+    "image_urls": [
+      "/images/polos-tees/ybz-pt-10.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/VDER8VrW.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-PT-11",
+    "sku": "YBZ-PT-111",
+    "name": "Diamond Jacquard Textured Crew Neck T-Shirt",
+    "category": "Polos & Tees",
+    "subcategory": "Tees & Polos",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 19,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Olive",
+        "hex": "#808000"
+      }
+    ],
+    "description": "Diamond Jacquard Textured Crew Neck T-Shirt. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/diamond-jacquard-textured-crew-neck-t-shirt",
+    "image_urls": [
+      "/images/polos-tees/ybz-pt-11.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/EjsjdhW-.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-PT-12",
+    "sku": "YBZ-PT-112",
+    "name": "Honeycomb Knit Polo, Snap Buttons",
+    "category": "Polos & Tees",
+    "subcategory": "Tees & Polos",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 20,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Burgundy",
+        "hex": "#800020"
+      },
+      {
+        "name": "Light Blue",
+        "hex": "#AEE3F4"
+      }
+    ],
+    "description": "Honeycomb Knit Polo, Snap Buttons. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/honeycomb-knit-polo-snap-buttons",
+    "image_urls": [
+      "/images/polos-tees/ybz-pt-12.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/RhT49A1c.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SJ-01",
+    "sku": "YBZ-SJ-101",
+    "name": "Urban Blues Plain Crew Neck Sweatshirt",
+    "category": "Sweaters & Jackets",
+    "subcategory": "Knitwear & Outerwear",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 9,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Urban Blues Plain Crew Neck Sweatshirt. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/urban-blues-plain-crew-neck-sweatshirt",
+    "image_urls": [
+      "/images/sweaters-jackets/ybz-sj-01.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/0MIkHl58.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SJ-02",
+    "sku": "YBZ-SJ-102",
+    "name": "Pull&Bear Plain Heavyweight Crew Neck Top",
+    "category": "Sweaters & Jackets",
+    "subcategory": "Knitwear & Outerwear",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 10,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Pull&Bear Plain Heavyweight Crew Neck Top. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/pullbear-plain-heavyweight-crew-neck-top",
+    "image_urls": [
+      "/images/sweaters-jackets/ybz-sj-02.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/HvIHl9qV.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SJ-03",
+    "sku": "YBZ-SJ-103",
+    "name": "Black Sleeve Logo Sweatshirt",
+    "category": "Sweaters & Jackets",
+    "subcategory": "Knitwear & Outerwear",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 11,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Black Sleeve Logo Sweatshirt. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/black-sleeve-logo-sweatshirt",
+    "image_urls": [
+      "/images/sweaters-jackets/ybz-sj-03.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/uIWxlMtm.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SJ-04",
+    "sku": "YBZ-SJ-104",
+    "name": "Emaggie Paris Cartoon Print Sweatshirt",
+    "category": "Sweaters & Jackets",
+    "subcategory": "Knitwear & Outerwear",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 12,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Off white",
+        "hex": "#F5F5F5"
+      }
+    ],
+    "description": "Emaggie Paris Cartoon Print Sweatshirt. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/emaggie-paris-cartoon-print-sweatshirt",
+    "image_urls": [
+      "/images/sweaters-jackets/ybz-sj-04.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/JJrX1WSv.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SJ-05",
+    "sku": "YBZ-SJ-105",
+    "name": "Exo-Men Distressed Knit Crew Neck Sweater",
+    "category": "Sweaters & Jackets",
+    "subcategory": "Knitwear & Outerwear",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 13,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Tan",
+        "hex": "#D2B48C"
+      }
+    ],
+    "description": "Exo-Men Distressed Knit Crew Neck Sweater. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/exo-men-distressed-knit-crew-neck-sweater",
+    "image_urls": [
+      "/images/sweaters-jackets/ybz-sj-05.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/eFtVqEHm.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SJ-06",
+    "sku": "YBZ-SJ-106",
+    "name": "Fine Knit Roll Neck Sweater",
+    "category": "Sweaters & Jackets",
+    "subcategory": "Knitwear & Outerwear",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 14,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      {
+        "name": "Off white",
+        "hex": "#F5F5F5"
+      }
+    ],
+    "description": "Fine Knit Roll Neck Sweater. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/fine-knit-roll-neck-sweater",
+    "image_urls": [
+      "/images/sweaters-jackets/ybz-sj-06.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/3Rs2JWxR.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SJ-07",
+    "sku": "YBZ-SJ-107",
+    "name": "Lee Logo Sweatshirt with Contrast Collar",
+    "category": "Sweaters & Jackets",
+    "subcategory": "Knitwear & Outerwear",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 15,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#000080"
+      }
+    ],
+    "description": "Lee Logo Sweatshirt with Contrast Collar. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/lee-logo-sweatshirt-with-contrast-collar",
+    "image_urls": [
+      "/images/sweaters-jackets/ybz-sj-07.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/dzDi2vyv.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SJ-08",
+    "sku": "YBZ-SJ-108",
+    "name": "Leather-Look Snap Jacket, Triangle Badge",
+    "category": "Sweaters & Jackets",
+    "subcategory": "Knitwear & Outerwear",
+    "priceUgx": 250000,
+    "regularPriceUgx": 250000,
+    "inStock": true,
+    "stock": 16,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Leather-Look Snap Jacket, Triangle Badge. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/leather-look-snap-jacket-triangle-badge",
+    "image_urls": [
+      "/images/sweaters-jackets/ybz-sj-08.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/YsIzF7Yd.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SJ-09",
+    "sku": "YBZ-SJ-109",
+    "name": "Columbia Zip Jacket",
+    "category": "Sweaters & Jackets",
+    "subcategory": "Knitwear & Outerwear",
+    "priceUgx": 250000,
+    "regularPriceUgx": 250000,
+    "inStock": true,
+    "stock": 17,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Brown",
+        "hex": "#8B4513"
+      },
+      {
+        "name": "Blue",
+        "hex": "#0000FF"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Columbia Zip Jacket. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/columbia-fleece-zip-jacket",
+    "image_urls": [
+      "/images/sweaters-jackets/ybz-sj-09.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/LuyLPvkx.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SJ-10",
+    "sku": "YBZ-SJ-110",
+    "name": "Quilted Puffer Gilet, Chest Badge",
+    "category": "Sweaters & Jackets",
+    "subcategory": "Knitwear & Outerwear",
+    "priceUgx": 250000,
+    "regularPriceUgx": 250000,
+    "inStock": true,
+    "stock": 18,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      {
+        "name": "Blue",
+        "hex": "#0000FF"
+      },
+      {
+        "name": "Camel",
+        "hex": "#C19A6B"
+      }
+    ],
+    "description": "Quilted Puffer Gilet, Chest Badge. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/pony-logo-quilted-puffer-gilet",
+    "image_urls": [
+      "/images/sweaters-jackets/ybz-sj-10.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/Z-kJPqZz.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SJ-11",
+    "sku": "YBZ-SJ-111",
+    "name": "Your Chic Suede-Feel Biker Jacket",
+    "category": "Sweaters & Jackets",
+    "subcategory": "Knitwear & Outerwear",
+    "priceUgx": 250000,
+    "regularPriceUgx": 250000,
+    "inStock": true,
+    "stock": 19,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#000080"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Your Chic Suede-Feel Biker Jacket. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/your-chic-suede-feel-biker-jacket",
+    "image_urls": [
+      "/images/sweaters-jackets/ybz-sj-11.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/73EefUy7.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SJ-12",
+    "sku": "YBZ-SJ-112",
+    "name": "Brushed Wool-Feel Overshirt Jacket, Leather-Look Collar",
+    "category": "Sweaters & Jackets",
+    "subcategory": "Knitwear & Outerwear",
+    "priceUgx": 250000,
+    "regularPriceUgx": 250000,
+    "inStock": true,
+    "stock": 20,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Taupe",
+        "hex": "#8B8589"
+      },
+      {
+        "name": "Brown",
+        "hex": "#8B4513"
+      }
+    ],
+    "description": "Brushed Wool-Feel Overshirt Jacket, Leather-Look Collar. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/brushed-wool-feel-overshirt-jacket-leather-look-collar",
+    "image_urls": [
+      "/images/sweaters-jackets/ybz-sj-12.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/sYss3OhK.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-01",
+    "sku": "YBZ-FW-101",
+    "name": "Amiri White and Lilac Star Sneakers",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 9,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "description": "Amiri White and Lilac Star Sneakers. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/amiri-white-and-lilac-star-sneakers",
+    "image_urls": [
+      "/images/footwear/ybz-fw-01.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/store/logos/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/1778420589075-iql076-amiri%20-%203.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-02",
+    "sku": "YBZ-FW-102",
+    "name": "Dsquared2 Olive and Brown Leather Mesh Runner Sneakers",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "priceUgx": 200000,
+    "regularPriceUgx": 200000,
+    "inStock": true,
+    "stock": 10,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Olive",
+        "hex": "#808000"
+      }
+    ],
+    "description": "Dsquared2 Olive and Brown Leather Mesh Runner Sneakers. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/dsquared2-olive-and-brown-leather-mesh-runner-sneakers",
+    "image_urls": [
+      "/images/footwear/ybz-fw-02.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/store/logos/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/1778420094889-zbin9h-dsqured%20-%203.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-03",
+    "sku": "YBZ-FW-103",
+    "name": "Prada Navy Pebbled Leather Sneakers with Brown Heel",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "priceUgx": 350000,
+    "regularPriceUgx": 350000,
+    "inStock": true,
+    "stock": 11,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#000080"
+      }
+    ],
+    "description": "Prada Navy Pebbled Leather Sneakers with Brown Heel. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/prada-navy-pebbled-leather-sneakers-with-brown-heel",
+    "image_urls": [
+      "/images/footwear/ybz-fw-03.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/store/logos/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/1778423387065-3sryw4-prada%20-%201.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-04",
+    "sku": "YBZ-FW-104",
+    "name": "Alberto Rossi Multicolour Chunky Sneakers",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 12,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#1E293B"
+      }
+    ],
+    "description": "Alberto Rossi Multicolour Chunky Sneakers. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/alberto-rossi-multicolour-chunky-sneakers",
+    "image_urls": [
+      "/images/footwear/ybz-fw-04.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/s9pC12JE.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-05",
+    "sku": "YBZ-FW-105",
+    "name": "Boss Navy Suede Runner Sneakers with White and Red Stripe",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 13,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#000080"
+      }
+    ],
+    "description": "Boss Navy Suede Runner Sneakers with White and Red Stripe. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/boss-navy-suede-runner-sneakers-with-white-and-red-stripe",
+    "image_urls": [
+      "/images/footwear/ybz-fw-05.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/3MjDTQpD.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-06",
+    "sku": "YBZ-FW-106",
+    "name": "Boss Black Ripstop Runner Sneakers",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 14,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Boss Black Ripstop Runner Sneakers. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/boss-black-ripstop-runner-sneakers",
+    "image_urls": [
+      "/images/footwear/ybz-fw-06.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/UQnrHv1p.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-07",
+    "sku": "YBZ-FW-107",
+    "name": "Zegna Techmerino Navy Knit Runner Sneakers",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 15,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#000080"
+      }
+    ],
+    "description": "Zegna Techmerino Navy Knit Runner Sneakers. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/zegna-techmerino-navy-knit-runner-sneakers",
+    "image_urls": [
+      "/images/footwear/ybz-fw-07.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/QBK0feke.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-08",
+    "sku": "YBZ-FW-108",
+    "name": "Baldinini Black Leather Velcro Strap Sneakers",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 16,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Baldinini Black Leather Velcro Strap Sneakers. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/baldinini-black-leather-velcro-strap-sneakers",
+    "image_urls": [
+      "/images/footwear/ybz-fw-08.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/uvJCytwS.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-09",
+    "sku": "YBZ-FW-109",
+    "name": "Marco Cassetti Leather and Suede Runner Sneakers",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 17,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Brown",
+        "hex": "#8B4513"
+      },
+      {
+        "name": "Navy",
+        "hex": "#000080"
+      }
+    ],
+    "description": "Marco Cassetti Leather and Suede Runner Sneakers. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/marco-cassetti-leather-and-suede-runner-sneakers",
+    "image_urls": [
+      "/images/footwear/ybz-fw-09.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/2Iq_ogTD.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-10",
+    "sku": "YBZ-FW-110",
+    "name": "Bruno Milan Black Pebbled Lace-Up Sneakers",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 18,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Bruno Milan Black Pebbled Lace-Up Sneakers. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/bruno-milan-black-pebbled-lace-up-sneakers",
+    "image_urls": [
+      "/images/footwear/ybz-fw-10.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/RclldLb1.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-11",
+    "sku": "YBZ-FW-111",
+    "name": "La Fabrika White Perforated Leather Sneakers with Suede Panels",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 19,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Burgundy",
+        "hex": "#800020"
+      }
+    ],
+    "description": "La Fabrika White Perforated Leather Sneakers with Suede Panels. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/la-fabrika-white-perforated-leather-sneakers-with-suede-panels",
+    "image_urls": [
+      "/images/footwear/ybz-fw-11.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/NEjMRkgL.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-12",
+    "sku": "YBZ-FW-112",
+    "name": "Clarks Unstructured Black Leather Lace-Up Sneakers",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": false,
+    "stock": 0,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Clarks Unstructured Black Leather Lace-Up Sneakers. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/clarks-unstructured-black-leather-lace-up-sneakers",
+    "image_urls": [
+      "/images/footwear/ybz-fw-12.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/o1mp4ORn.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-13",
+    "sku": "YBZ-FW-113",
+    "name": "LifeStyle Woven Leather Lace-Up Derby Shoes",
+    "category": "Footwear",
+    "subcategory": "Loafers & Dress Shoes",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 21,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "LifeStyle Woven Leather Lace-Up Derby Shoes. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/lifestyle-woven-leather-lace-up-derby-shoes",
+    "image_urls": [
+      "/images/footwear/ybz-fw-13.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/vNXLILDF.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-14",
+    "sku": "YBZ-FW-114",
+    "name": "Fad Fine Wingtip Derby Shoes, Paisley Brogueing",
+    "category": "Footwear",
+    "subcategory": "Loafers & Dress Shoes",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 8,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Tan",
+        "hex": "#D2B48C"
+      }
+    ],
+    "description": "Fad Fine Wingtip Derby Shoes, Paisley Brogueing. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/fad-fine-wingtip-derby-shoes-paisley-brogueing",
+    "image_urls": [
+      "/images/footwear/ybz-fw-14.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/8dtTuEjj.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-15",
+    "sku": "YBZ-FW-115",
+    "name": "Fad Fine Bow Loafers, F Logo",
+    "category": "Footwear",
+    "subcategory": "Loafers & Dress Shoes",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 9,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Fad Fine Bow Loafers, F Logo. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/fad-fine-bow-loafers-f-logo",
+    "image_urls": [
+      "/images/footwear/ybz-fw-15.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/wKAkfr3q.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-16",
+    "sku": "YBZ-FW-116",
+    "name": "Fad Fine Polished Wingtip Oxfords",
+    "category": "Footwear",
+    "subcategory": "Loafers & Dress Shoes",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 10,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Fad Fine Polished Wingtip Oxfords. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/fad-fine-polished-wingtip-oxfords",
+    "image_urls": [
+      "/images/footwear/ybz-fw-16.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/gc7BHxEI.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-17",
+    "sku": "YBZ-FW-117",
+    "name": "Fad Fine Smooth Double Monk Strap Shoes",
+    "category": "Footwear",
+    "subcategory": "Loafers & Dress Shoes",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 11,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Fad Fine Smooth Double Monk Strap Shoes. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/fad-fine-smooth-double-monk-strap-shoes",
+    "image_urls": [
+      "/images/footwear/ybz-fw-17.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/ZyQotIi_.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-18",
+    "sku": "YBZ-FW-118",
+    "name": "Dessalto Loafers, Braided Cord with Metal Beads",
+    "category": "Footwear",
+    "subcategory": "Loafers & Dress Shoes",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 12,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Dessalto Loafers, Braided Cord with Metal Beads. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/dessalto-loafers-braided-cord-with-metal-beads",
+    "image_urls": [
+      "/images/footwear/ybz-fw-18.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/jYLi23b_.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-19",
+    "sku": "YBZ-FW-119",
+    "name": "Fad Fine Pebbled Double Monk Strap Shoes, Perforated Toe",
+    "category": "Footwear",
+    "subcategory": "Loafers & Dress Shoes",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 13,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Fad Fine Pebbled Double Monk Strap Shoes, Perforated Toe. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/fad-fine-pebbled-double-monk-strap-shoes-perforated-toe",
+    "image_urls": [
+      "/images/footwear/ybz-fw-19.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/np4IeY_u.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-20",
+    "sku": "YBZ-FW-120",
+    "name": "Fad Fine Leather Penny Loafers",
+    "category": "Footwear",
+    "subcategory": "Loafers & Dress Shoes",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 14,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Fad Fine Leather Penny Loafers. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/fad-fine-leather-penny-loafers",
+    "image_urls": [
+      "/images/footwear/ybz-fw-20.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/Ne7mMgir.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-21",
+    "sku": "YBZ-FW-121",
+    "name": "Roberto Venuti Penny Loafers, Braided Strap",
+    "category": "Footwear",
+    "subcategory": "Loafers & Dress Shoes",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 15,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Tan",
+        "hex": "#D2B48C"
+      }
+    ],
+    "description": "Roberto Venuti Penny Loafers, Braided Strap. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/roberto-venuti-penny-loafers-braided-strap",
+    "image_urls": [
+      "/images/footwear/ybz-fw-21.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/uZITDGl5.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-22",
+    "sku": "YBZ-FW-122",
+    "name": "Fad Fine Two-Tone Wingtip Derby Shoes",
+    "category": "Footwear",
+    "subcategory": "Loafers & Dress Shoes",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 16,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#1E293B"
+      }
+    ],
+    "description": "Fad Fine Two-Tone Wingtip Derby Shoes. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/fad-fine-two-tone-wingtip-derby-shoes",
+    "image_urls": [
+      "/images/footwear/ybz-fw-22.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/TT7_a7U3.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-23",
+    "sku": "YBZ-FW-123",
+    "name": "Anax Pebbled Leather Cap-Toe Oxfords",
+    "category": "Footwear",
+    "subcategory": "Loafers & Dress Shoes",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 17,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Anax Pebbled Leather Cap-Toe Oxfords. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/anax-pebbled-leather-cap-toe-oxfords",
+    "image_urls": [
+      "/images/footwear/ybz-fw-23.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/SWIOGkIi.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-24",
+    "sku": "YBZ-FW-124",
+    "name": "Anax Semi-Brogue Oxfords",
+    "category": "Footwear",
+    "subcategory": "Loafers & Dress Shoes",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 18,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Anax Semi-Brogue Oxfords. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/anax-semi-brogue-oxfords",
+    "image_urls": [
+      "/images/footwear/ybz-fw-24.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/1eY3oeFP.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-AC-01",
+    "sku": "YBZ-AC-101",
+    "name": "Red Boxer Briefs Cotton Finish",
+    "category": "Accessories",
+    "subcategory": "Everyday Accessories",
+    "priceUgx": 30000,
+    "regularPriceUgx": 30000,
+    "inStock": true,
+    "stock": 9,
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#FF0000"
+      },
+      {
+        "name": "Light Blue",
+        "hex": "#AEE3F4"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      {
+        "name": "Army Green",
+        "hex": "#53794E"
+      }
+    ],
+    "description": "Red Boxer Briefs Cotton Finish. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/red-boxer-briefs-cotton-finish",
+    "image_urls": [
+      "/images/accessories/ybz-ac-01.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/w6Zv2qRt.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-AC-02",
+    "sku": "YBZ-AC-102",
+    "name": "Umbro Boxer Red Black top",
+    "category": "Accessories",
+    "subcategory": "Everyday Accessories",
+    "priceUgx": 30000,
+    "regularPriceUgx": 30000,
+    "inStock": true,
+    "stock": 10,
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#FF0000"
+      },
+      {
+        "name": "Navy",
+        "hex": "#000080"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Umbro Boxer Red Black top. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/umbro-boxer-red-black-top",
+    "image_urls": [
+      "/images/accessories/ybz-ac-02.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/yICk06L5.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-AC-03",
+    "sku": "YBZ-AC-103",
+    "name": "Umbro Men's Navy Blue & White Boxer Brief",
+    "category": "Accessories",
+    "subcategory": "Everyday Accessories",
+    "priceUgx": 250000,
+    "regularPriceUgx": 250000,
+    "inStock": true,
+    "stock": 11,
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#1E293B"
+      }
+    ],
+    "description": "Umbro Men's Navy Blue & White Boxer Brief. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/umbro-mens-navy-blue-white-boxer-brief",
+    "image_urls": [
+      "/images/accessories/ybz-ac-03.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/10C0B9VN.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-AC-04",
+    "sku": "YBZ-AC-104",
+    "name": "Green Striped Boxer",
+    "category": "Accessories",
+    "subcategory": "Everyday Accessories",
+    "priceUgx": 30000,
+    "regularPriceUgx": 30000,
+    "inStock": true,
+    "stock": 12,
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#1E293B"
+      }
+    ],
+    "description": "Green Striped Boxer. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/green-striped-boxer",
+    "image_urls": [
+      "/images/accessories/ybz-ac-04.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/KDlkAOTh.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-BT-04",
+    "sku": "YBZ-BT-104",
+    "name": "Glen Plaid Woven Boxer Shorts",
+    "category": "Bottoms",
+    "subcategory": "Shorts",
+    "priceUgx": 30000,
+    "regularPriceUgx": 30000,
+    "inStock": true,
+    "stock": 12,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#1E293B"
+      }
+    ],
+    "description": "Glen Plaid Woven Boxer Shorts. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/glen-plaid-woven-boxer-shorts",
+    "image_urls": [
+      "/images/bottoms/ybz-bt-04.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/3mVnhWjQ.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-AC-05",
+    "sku": "YBZ-AC-105",
+    "name": "Alpha Men's Retro Boxer Briefs",
+    "category": "Accessories",
+    "subcategory": "Everyday Accessories",
+    "priceUgx": 50000,
+    "regularPriceUgx": 50000,
+    "inStock": true,
+    "stock": 13,
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#1E293B"
+      }
+    ],
+    "description": "Alpha Men's Retro Boxer Briefs. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/alpha-mens-retro-boxer-briefs",
+    "image_urls": [
+      "/images/accessories/ybz-ac-05.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/kpwIMGvm.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-AC-06",
+    "sku": "YBZ-AC-106",
+    "name": "Holler Liverpool FC Stealth Crest Watch",
+    "category": "Accessories",
+    "subcategory": "Everyday Accessories",
+    "priceUgx": 350000,
+    "regularPriceUgx": 350000,
+    "inStock": true,
+    "stock": 14,
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#1E293B"
+      }
+    ],
+    "description": "Holler Liverpool FC Stealth Crest Watch. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/holler-liverpool-fc-stealth-crest-watch",
+    "image_urls": [
+      "/images/accessories/ybz-ac-06.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/2nMaG2I2.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-AC-07",
+    "sku": "YBZ-AC-107",
+    "name": "Liverpool FC Men's Holler \"YNWA\" Black Checkerboard Watch",
+    "category": "Accessories",
+    "subcategory": "Everyday Accessories",
+    "priceUgx": 100000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 15,
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#1E293B"
+      }
+    ],
+    "description": "Liverpool FC Men's Holler \"YNWA\" Black Checkerboard Watch. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/liverpool-fc-mens-holler-ynwa-black-checkerboard-watch",
+    "image_urls": [
+      "/images/accessories/ybz-ac-07.jpeg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/store/logos/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/1778472304323-kwuh3c-remove_the_additional_label_on_202605110703.jpeg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-AC-08",
+    "sku": "YBZ-AC-108",
+    "name": "Liverpool FC Men's Holler \"Crest Edition\" Watch with Black Sport Strap",
+    "category": "Accessories",
+    "subcategory": "Everyday Accessories",
+    "priceUgx": 100000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 16,
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#1E293B"
+      }
+    ],
+    "description": "Liverpool FC Men's Holler \"Crest Edition\" Watch with Black Sport Strap. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/liverpool-fc-mens-holler-crest-edition-watch-with-black-sport-strap",
+    "image_urls": [
+      "/images/accessories/ybz-ac-08.jpeg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/store/logos/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/1778470574048-skz8a8-make_the_hand_african_2K_202605110633.jpeg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-AC-09",
+    "sku": "YBZ-AC-109",
+    "name": "Liverpool FC Men's Official \"You'll Never Walk Alone\" Watch by Holler",
+    "category": "Accessories",
+    "subcategory": "Everyday Accessories",
+    "priceUgx": 100000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 17,
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#1E293B"
+      }
+    ],
+    "description": "Liverpool FC Men's Official \"You'll Never Walk Alone\" Watch by Holler. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/liverpool-fc-mens-official-youll-never-walk-alone-watch-by-holler",
+    "image_urls": [
+      "/images/accessories/ybz-ac-09.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/lzmC7SsN.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-AC-10",
+    "sku": "YBZ-AC-110",
+    "name": "Black and Grey Stripe Woven Stretch Belt, Brown Leather Tab",
+    "category": "Accessories",
+    "subcategory": "Everyday Accessories",
+    "priceUgx": 100000,
+    "regularPriceUgx": 100000,
+    "inStock": true,
+    "stock": 18,
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#D6D6D6"
+      }
+    ],
+    "description": "Black and Grey Stripe Woven Stretch Belt, Brown Leather Tab. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/black-and-grey-stripe-woven-stretch-belt-brown-leather-tab",
+    "image_urls": [
+      "/images/accessories/ybz-ac-10.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/9X382ykI.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-AC-11",
+    "sku": "YBZ-AC-111",
+    "name": "Brown Leather Belt, Contrast Cream Stitching",
+    "category": "Accessories",
+    "subcategory": "Everyday Accessories",
+    "priceUgx": 100000,
+    "regularPriceUgx": 100000,
+    "inStock": true,
+    "stock": 19,
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name": "Brown",
+        "hex": "#8B4513"
+      }
+    ],
+    "description": "Brown Leather Belt, Contrast Cream Stitching. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/brown-leather-belt-contrast-cream-stitching",
+    "image_urls": [
+      "/images/accessories/ybz-ac-11.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/2qkp2OS9.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-22",
+    "sku": "YBZ-SH-122",
+    "name": "Thom Browne Men's White and Grey Plaid Cotton Shirt with RWB Arm Stripes",
+    "category": "Shirts",
+    "subcategory": "Shirts",
+    "priceUgx": 250000,
+    "regularPriceUgx": 250000,
+    "inStock": true,
+    "stock": 16,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#1E293B"
+      }
+    ],
+    "description": "Thom Browne Men's White and Grey Plaid Cotton Shirt with RWB Arm Stripes. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/thom-browne-mens-white-and-grey-plaid-cotton-shirt-with-rwb-arm-stripes",
+    "image_urls": [
+      "/images/shirts/ybz-sh-22.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/store/logos/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/1778470452356-womuw1-shirt%20-%20checked%20-2.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-BT-05",
+    "sku": "YBZ-BT-105",
+    "name": "Thom Browne Men's Not Jean White arm stripes",
+    "category": "Bottoms",
+    "subcategory": "Trousers & Chinos",
+    "priceUgx": 250000,
+    "regularPriceUgx": 250000,
+    "inStock": true,
+    "stock": 13,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#1E293B"
+      }
+    ],
+    "description": "Thom Browne Men's Not Jean White arm stripes. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/thom-browne-mens-not-jean-white-arm-stripes",
+    "image_urls": [
+      "/images/bottoms/ybz-bt-05.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/rVJ-coIN.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-23",
+    "sku": "YBZ-SH-123",
+    "name": "Thom Browne Embroidered Oxford Shirt",
+    "category": "Shirts",
+    "subcategory": "Shirts",
+    "priceUgx": 250000,
+    "regularPriceUgx": 250000,
+    "inStock": true,
+    "stock": 17,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#1E293B"
+      }
+    ],
+    "description": "Thom Browne Embroidered Oxford Shirt. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/thom-browne-embroidered-oxford-shirt",
+    "image_urls": [
+      "/images/shirts/ybz-sh-23.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/Vf5fjjMz.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-BT-06",
+    "sku": "YBZ-BT-106",
+    "name": "Thom Browne Men's 4-Bar Tech Shorts Charcoal Grey",
+    "category": "Bottoms",
+    "subcategory": "Shorts",
+    "priceUgx": 200000,
+    "regularPriceUgx": 200000,
+    "inStock": true,
+    "stock": 14,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#1E293B"
+      }
+    ],
+    "description": "Thom Browne Men's 4-Bar Tech Shorts Charcoal Grey. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/thom-browne-mens-4-bar-tech-shorts-charcoal-grey",
+    "image_urls": [
+      "/images/bottoms/ybz-bt-06.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/kzRr6jSp.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-24",
+    "sku": "YBZ-SH-124",
+    "name": "Oxford Button-Down Shirt, Flag Print",
+    "category": "Shirts",
+    "subcategory": "Shirts",
+    "priceUgx": 250000,
+    "regularPriceUgx": 250000,
+    "inStock": true,
+    "stock": 18,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#D6D6D6"
+      },
+      {
+        "name": "Light Blue",
+        "hex": "#AEE3F4"
+      }
+    ],
+    "description": "Oxford Button-Down Shirt, Flag Print. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/oxford-button-down-shirt-flag-print",
+    "image_urls": [
+      "/images/shirts/ybz-sh-24.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/1fCjLpyC.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-25",
+    "sku": "YBZ-SH-125",
+    "name": "Teal Plaid Shirt",
+    "category": "Shirts",
+    "subcategory": "Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 19,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#1E293B"
+      }
+    ],
+    "description": "Teal Plaid Shirt. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/teal-plaid-shirt",
+    "image_urls": [
+      "/images/shirts/ybz-sh-25.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/Vhu3CxPl.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-26",
+    "sku": "YBZ-SH-126",
+    "name": "Blue and Beige Plaid Shirt",
+    "category": "Shirts",
+    "subcategory": "Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 20,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#1E293B"
+      }
+    ],
+    "description": "Blue and Beige Plaid Shirt. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/blue-and-beige-plaid-shirt",
+    "image_urls": [
+      "/images/shirts/ybz-sh-26.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/Iby76Guc.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-27",
+    "sku": "YBZ-SH-127",
+    "name": "Mint and Blue Check Shirt",
+    "category": "Shirts",
+    "subcategory": "Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 21,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#1E293B"
+      }
+    ],
+    "description": "Mint and Blue Check Shirt. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/mint-and-blue-check-shirt",
+    "image_urls": [
+      "/images/shirts/ybz-sh-27.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/kF7hhQD5.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-SH-28",
+    "sku": "YBZ-SH-128",
+    "name": "Marks & Spencer Men’s Premium Tailored Stripe Shirt",
+    "category": "Shirts",
+    "subcategory": "Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 8,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#000080"
+      },
+      {
+        "name": "Pink",
+        "hex": "#FFC0CB"
+      },
+      {
+        "name": "Blue",
+        "hex": "#0000FF"
+      }
+    ],
+    "description": "Marks & Spencer Men’s Premium Tailored Stripe Shirt. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/marks-spencer-mens-premium-tailored-stripe-shirt",
+    "image_urls": [
+      "/images/shirts/ybz-sh-28.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/9pEPLqu1.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-25",
+    "sku": "YBZ-FW-125",
+    "name": "Anax Pebbled Leather Penny Loafers",
+    "category": "Footwear",
+    "subcategory": "Loafers & Shoes",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 19,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Anax Pebbled Leather Penny Loafers. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/anax-pebbled-leather-penny-loafers",
+    "image_urls": [
+      "/images/footwear/ybz-fw-25.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/HARlNCiM.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-26",
+    "sku": "YBZ-FW-126",
+    "name": "Dessalto Leather Bar Loafers",
+    "category": "Footwear",
+    "subcategory": "Loafers & Shoes",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 20,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Tan",
+        "hex": "#D2B48C"
+      }
+    ],
+    "description": "Dessalto Leather Bar Loafers. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/dessalto-leather-bar-loafers",
+    "image_urls": [
+      "/images/footwear/ybz-fw-26.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/6UXgnTim.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-27",
+    "sku": "YBZ-FW-127",
+    "name": "LifeStyle Fringe Loafers, Silver Horsebit",
+    "category": "Footwear",
+    "subcategory": "Loafers & Shoes",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 21,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "LifeStyle Fringe Loafers, Silver Horsebit. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/lifestyle-fringe-loafers-silver-horsebit",
+    "image_urls": [
+      "/images/footwear/ybz-fw-27.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/uc7VGhRV.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-FW-28",
+    "sku": "YBZ-FW-128",
+    "name": "Marco Cassetti Pebbled Leather Apron-Toe Derby Shoes",
+    "category": "Footwear",
+    "subcategory": "Loafers & Shoes",
+    "priceUgx": 400000,
+    "regularPriceUgx": 400000,
+    "inStock": true,
+    "stock": 8,
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "colors": [
+      {
+        "name": "Brown",
+        "hex": "#8B4513"
+      }
+    ],
+    "description": "Marco Cassetti Pebbled Leather Apron-Toe Derby Shoes. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/marco-cassetti-pebbled-leather-apron-toe-derby-shoes",
+    "image_urls": [
+      "/images/footwear/ybz-fw-28.jpg"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/xFjZePS5.jpg",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-PT-13",
+    "sku": "YBZ-PT-113",
+    "name": "River Island Performance Polo, Striped Tipped Collar",
+    "category": "Polos & Tees",
+    "subcategory": "Polos",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 21,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "River Island Performance Polo, Striped Tipped Collar. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/river-island-performance-polo-striped-tipped-collar",
+    "image_urls": [
+      "/images/polos-tees/ybz-pt-13.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/IKLj3c3F.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-AC-12",
+    "sku": "YBZ-AC-112",
+    "name": "Black Chain Collar Spray Print T-Shirt",
+    "category": "Accessories",
+    "subcategory": "Men's Accessories",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": false,
+    "stock": 0,
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Black Chain Collar Spray Print T-Shirt. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/black-chain-collar-spray-print-t-shirt",
+    "image_urls": [
+      "/images/accessories/ybz-ac-12.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/VJ238xdS.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-PT-14",
+    "sku": "YBZ-PT-114",
+    "name": "Purple Faded Lettering Logo T-Shirt",
+    "category": "Polos & Tees",
+    "subcategory": "T-Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 8,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#800080"
+      }
+    ],
+    "description": "Purple Faded Lettering Logo T-Shirt. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/purple-faded-lettering-logo-t-shirt",
+    "image_urls": [
+      "/images/polos-tees/ybz-pt-14.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/KHxNz1c_.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  },
+  {
+    "id": "YBZ-PT-15",
+    "sku": "YBZ-PT-115",
+    "name": "Black Crew Neck T-Shirt, Chest Logo",
+    "category": "Polos & Tees",
+    "subcategory": "T-Shirts",
+    "priceUgx": 150000,
+    "regularPriceUgx": 150000,
+    "inStock": true,
+    "stock": 9,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "description": "Black Crew Neck T-Shirt, Chest Logo. Crafted for modern Kampala everyday style — clean fit, breathable construction, and dependable finish for casual and smart-casual wear at Yebaz, Kooki Tower.",
+    "sourceUrl": "https://www.fashionstatementug.com/products/black-crew-neck-t-shirt-chest-logo",
+    "image_urls": [
+      "/images/polos-tees/ybz-pt-15.png"
+    ],
+    "remote_image_url": "https://media.kampestore.com/org/m37ci3IByB0WO5eMaEgYvsFhXGgEc9Tl/ASMz7YTP.png",
+    "featured": false,
+    "isNew": false,
+    "topSelling": false
+  }
+]

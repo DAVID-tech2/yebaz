@@ -1,0 +1,239 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model (Yebaz Menswear E-Commerce)
+// ===============================================================
+//
+// Collection: users/{uid}
+//   - uid: string (optional, must match path uid on create, immutable for owner)
+//   - name: string (optional, <= 120 chars)
+//   - email: string (optional, <= 180 chars, immutable for owner)
+//   - phone: string (optional, <= 40 chars)
+//   - addresses: list (optional, <= 20 items)
+//   - wishlist: list (optional, <= 200 items)
+//   - role: string (required on create; 'customer' only on self-create, immutable for owner, admin may manage)
+//   - createdAt: timestamp (optional on create, immutable for owner)
+//   - updatedAt: timestamp (optional)
+//
+// Collection: products/{id}
+//   - Public read storefront catalog; admin-only writes.
+//
+// Collection: settings/{id}
+//   - Public read storefront configuration; admin-only writes.
+//
+// Collection: blogPosts/{id}
+//   - published: bool (controls public read visibility; drafts are admin-only)
+//   - publishedAt: timestamp (used for ordering published posts)
+//   - Admin-only writes.
+//
+// Collection: orders/{id}
+//   - orderNumber: string (required, 1..64 chars)
+//   - items: list (required, 1..100 items)
+//   - totalUgx: number (required, > 0 and <= 1,000,000,000)
+//   - customer: map (required, <= 20 keys)
+//   - status: string (required on create, must be 'Pending')
+//   - paymentStatus: string (required on create, 'Pending Verification' or 'Awaiting Payment')
+//   - userId: string | null (required on create; must equal auth.uid when signed in, null for guests)
+//   - createdAt: timestamp (required)
+//   - Admin-only update/delete; get/list allowed for admin or owning signed-in user.
+//
+// Collection: messages/{id}
+//   - message: string (required, 1..4000 chars)
+//   - createdAt: timestamp (required)
+//   - name: string (optional, <= 120 chars)
+//   - email: string (optional, <= 180 chars)
+//   - phone: string (optional, <= 40 chars)
+//   - subject: string (optional, <= 200 chars)
+//   - Public create; admin-only read/update/delete.
+//
+// Collection: newsletter/{id}
+//   - email: string (required, 5..180 chars, matches '.*@.*\\..*')
+//   - createdAt: timestamp (required)
+//   - Public create; admin-only read/update/delete.
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function isAdmin() {
+      return isSignedIn()
+        && exists(/databases/$(database)/documents/users/$(request.auth.uid))
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+
+    function hasRequiredFields(fields) {
+      return request.resource.data.keys().hasAll(fields);
+    }
+
+    function isValidOptionalString(data, field, maxLen) {
+      return !(field in data)
+        || (data[field] is string && data[field].size() <= maxLen);
+    }
+
+    function isValidOptionalTimestamp(data, field) {
+      return !(field in data) || data[field] is timestamp;
+    }
+
+    function isValidOptionalList(data, field, maxSize) {
+      return !(field in data)
+        || (data[field] is list && data[field].size() <= maxSize);
+    }
+
+    function isValidEmailFormat(email) {
+      return email is string
+        && email.size() >= 5
+        && email.size() <= 180
+        && email.matches('.*@.*\\..*');
+    }
+
+    // ===============================================================
+    // Domain Validators
+    // ===============================================================
+
+    function isValidUserFields(data) {
+      return isValidOptionalString(data, 'name', 120)
+        && isValidOptionalString(data, 'email', 180)
+        && isValidOptionalString(data, 'phone', 40)
+        && isValidOptionalList(data, 'addresses', 20)
+        && isValidOptionalList(data, 'wishlist', 200)
+        && isValidOptionalTimestamp(data, 'createdAt')
+        && isValidOptionalTimestamp(data, 'updatedAt');
+    }
+
+    function isValidUserCreate(uid, data) {
+      return data.keys().hasOnly([
+          'uid', 'name', 'email', 'phone', 'addresses', 'wishlist',
+          'role', 'createdAt', 'updatedAt'
+        ])
+        && (!('uid' in data) || data.uid == uid)
+        && data.role == 'customer'
+        && isValidUserFields(data);
+    }
+
+    function isValidUserOwnerUpdate() {
+      let affected = request.resource.data.diff(resource.data).affectedKeys();
+      return affected.hasOnly(['name', 'phone', 'addresses', 'wishlist', 'updatedAt'])
+        && (!('role' in request.resource.data) || request.resource.data.role == resource.data.role)
+        && isValidUserFields(request.resource.data);
+    }
+
+    function isValidOrderCreate(data) {
+      return hasRequiredFields([
+          'orderNumber', 'items', 'totalUgx', 'customer',
+          'status', 'paymentStatus', 'userId', 'createdAt'
+        ])
+        && data.orderNumber is string
+        && data.orderNumber.size() > 0
+        && data.orderNumber.size() <= 64
+        && data.items is list
+        && data.items.size() > 0
+        && data.items.size() <= 100
+        && data.totalUgx is number
+        && data.totalUgx > 0
+        && data.totalUgx <= 1000000000
+        && data.customer is map
+        && data.customer.size() <= 20
+        && data.status == 'Pending'
+        && data.paymentStatus in ['Pending Verification', 'Awaiting Payment']
+        && data.createdAt is timestamp
+        && (
+          (isSignedIn() && data.userId == request.auth.uid)
+          || (!isSignedIn() && data.userId == null)
+        )
+        && isValidOptionalString(data, 'notes', 1000)
+        && isValidOptionalString(data, 'paymentMethod', 80)
+        && isValidOptionalString(data, 'paymentReference', 120)
+        && isValidOptionalString(data, 'deliveryMethod', 80)
+        && isValidOptionalString(data, 'promoCode', 64)
+        && isValidOptionalString(data, 'currency', 10);
+    }
+
+    function isValidMessageCreate(data) {
+      return hasRequiredFields(['message', 'createdAt'])
+        && data.message is string
+        && data.message.size() > 0
+        && data.message.size() <= 4000
+        && data.createdAt is timestamp
+        && isValidOptionalString(data, 'name', 120)
+        && isValidOptionalString(data, 'email', 180)
+        && isValidOptionalString(data, 'phone', 40)
+        && isValidOptionalString(data, 'subject', 200)
+        && isValidOptionalString(data, 'source', 60);
+    }
+
+    function isValidNewsletterCreate(data) {
+      return hasRequiredFields(['email', 'createdAt'])
+        && isValidEmailFormat(data.email)
+        && data.createdAt is timestamp
+        && isValidOptionalString(data, 'source', 60);
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    // User profiles (contain PII: owner or admin read only)
+    match /users/{uid} {
+      allow read: if isOwner(uid) || isAdmin();
+      allow create: if isOwner(uid) && isValidUserCreate(uid, request.resource.data);
+      allow update: if (isOwner(uid) && isValidUserOwnerUpdate())
+        || (isAdmin() && isValidUserFields(request.resource.data));
+      allow delete: if isAdmin();
+    }
+
+    // Product catalog (public storefront read, admin write)
+    match /products/{id} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Storefront settings (public read, admin write)
+    match /settings/{id} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Editorial / blog posts (published posts public, drafts admin-only)
+    match /blogPosts/{id} {
+      allow read: if resource.data.published == true || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    // Orders (guest or signed-in create with strict initial state; owner/admin read)
+    match /orders/{id} {
+      allow create: if isValidOrderCreate(request.resource.data);
+      allow get, list: if isAdmin() || (isSignedIn() && resource.data.userId == request.auth.uid);
+      allow update, delete: if isAdmin();
+    }
+
+    // Contact messages (public create with bounds; admin-only management)
+    match /messages/{id} {
+      allow create: if isValidMessageCreate(request.resource.data);
+      allow read, update, delete: if isAdmin();
+    }
+
+    // Newsletter signups (public create with email validation; admin-only management)
+    match /newsletter/{id} {
+      allow create: if isValidNewsletterCreate(request.resource.data);
+      allow read, update, delete: if isAdmin();
+    }
+
+    // Default deny everything else
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
