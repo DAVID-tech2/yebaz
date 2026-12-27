@@ -39,6 +39,18 @@ app.use(
 );
 app.use(express.json({ limit: '1mb' }));
 
+// Root route for UptimeRobot & browser checks (prevents 404 DOWN alerts)
+app.get('/', (req, res) => {
+  res.status(200).json({
+    ok: true,
+    service: 'yebaz-menswear-api',
+    status: 'live',
+    health: '/api/health',
+    catalogItems: getCatalogCount(),
+    firestoreConnected: Boolean(firestoreDb)
+  });
+});
+
 // Health check
 app.get('/api/health', (req, res) => {
   res.json({
@@ -186,6 +198,6 @@ app.post('/api/contact', async (req, res) => {
   }
 });
 
-app.listen(PORT, () => {
-  console.log(`Yebaz API listening on http://localhost:${PORT} (catalog items: ${getCatalogCount()})`);
+app.listen(PORT, '0.0.0.0', () => {
+  console.log(`Yebaz API listening on http://0.0.0.0:${PORT} (catalog items: ${getCatalogCount()})`);
 });
