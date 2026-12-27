@@ -218,31 +218,45 @@ function buildLocalSynthesis(query, context, orderInfo, orderCode) {
   return lines.join('\n');
 }
 
+async function fetchWithTimeout(url, options, timeoutMs = 4500) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    return await fetch(url, { ...options, signal: controller.signal });
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 async function callGemini(systemPrompt, userMessage) {
   const key = process.env.GEMINI_API_KEY;
   if (!key) return null;
   const models = [
-    process.env.GEMINI_MODEL || 'gemini-flash-latest',
-    'gemini-flash-lite-latest'
+    process.env.GEMINI_MODEL || 'gemini-flash-lite-latest',
+    'gemini-flash-latest'
   ];
   for (const model of models) {
     try {
       const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(key)}`;
-      const res = await fetch(url, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          systemInstruction: { parts: [{ text: systemPrompt }] },
-          contents: [{ role: 'user', parts: [{ text: userMessage }] }],
-          generationConfig: { temperature: 0.4, maxOutputTokens: 450 }
-        })
-      });
+      const res = await fetchWithTimeout(
+        url,
+        {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            systemInstruction: { parts: [{ text: systemPrompt }] },
+            contents: [{ role: 'user', parts: [{ text: userMessage }] }],
+            generationConfig: { temperature: 0.4, maxOutputTokens: 320 }
+          })
+        },
+        4500
+      );
       if (!res.ok) continue;
       const data = await res.json();
       const text = data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
       if (text) return text;
     } catch {
-      // try next model
+      // timeout or network error — try next model fast
     }
   }
   return null;
@@ -257,28 +271,32 @@ async function callGroq(systemPrompt, userMessage) {
   ];
   for (const model of models) {
     try {
-      const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${key}`
+      const res = await fetchWithTimeout(
+        'https://api.groq.com/openai/v1/chat/completions',
+        {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Authorization: `Bearer ${key}`
+          },
+          body: JSON.stringify({
+            model,
+            messages: [
+              { role: 'system', content: systemPrompt },
+              { role: 'user', content: userMessage }
+            ],
+            temperature: 0.4,
+            max_tokens: 320
+          })
         },
-        body: JSON.stringify({
-          model,
-          messages: [
-            { role: 'system', content: systemPrompt },
-            { role: 'user', content: userMessage }
-          ],
-          temperature: 0.4,
-          max_tokens: 450
-        })
-      });
+        4500
+      );
       if (!res.ok) continue;
       const data = await res.json();
       const text = data?.choices?.[0]?.message?.content?.trim();
       if (text) return text;
     } catch {
-      // try next model
+      // timeout or network error — try next model fast
     }
   }
   return null;
@@ -323,12 +341,13 @@ export async function answerAssistantMessage(message, history = [], firestoreDb 
     orderSnippet
   ].join('\n');
 
-  let reply = await callGemini(systemPrompt, query);
-  let provider = 'gemini';
+  // Groq first for sub-second replies -> Gemini flash-lite fallback -> instant local RAG
+  let reply = await callGroq(systemPrompt, query);
+  let provider = 'groq';
 
   if (!reply) {
-    reply = await callGroq(systemPrompt, query);
-    provider = 'groq';
+    reply = await callGemini(systemPrompt, query);
+    provider = 'gemini';
   }
 
   if (!reply) {

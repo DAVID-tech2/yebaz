@@ -120,10 +120,13 @@ export default function YebazAssistant() {
     setTyping(true);
 
     const apiUrl = import.meta.env.VITE_API_URL || '';
+    const controller = new AbortController();
+    const timer = window.setTimeout(() => controller.abort(), 7500);
     try {
       const res = await fetch(`${apiUrl}/api/assistant/chat`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
+        signal: controller.signal,
         body: JSON.stringify({
           message: text,
           history: messages.slice(-6).map((m) => ({ role: m.role, text: m.text }))
@@ -154,6 +157,7 @@ export default function YebazAssistant() {
         }
       ]);
     } finally {
+      window.clearTimeout(timer);
       setTyping(false);
     }
   }
