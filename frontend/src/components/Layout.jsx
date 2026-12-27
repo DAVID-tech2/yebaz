@@ -119,7 +119,7 @@ export default function Layout({ children }) {
             </button>
             <Link to="/" className="flex items-center gap-2.5 shrink-0">
               <img
-                src="/images/brand/yebaz-logo.svg"
+                src="/images/brand/yebaz-logo.jpg"
                 alt="Yebaz"
                 className="w-9 h-9 rounded-xl"
               />
@@ -255,7 +255,7 @@ export default function Layout({ children }) {
         <div className="max-w-7xl mx-auto px-4 py-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
           <div>
             <Link to="/" className="flex items-center gap-2.5 mb-4">
-              <img src="/images/brand/yebaz-logo.svg" alt="Yebaz" className="w-9 h-9 rounded-xl" />
+              <img src="/images/brand/yebaz-logo.jpg" alt="Yebaz" className="w-9 h-9 rounded-xl" />
               <span className="text-xl font-extrabold text-white tracking-tight">YEBAZ</span>
             </Link>
             <p className="text-sm text-slate-400 leading-relaxed mb-4">
@@ -493,7 +493,7 @@ export default function Layout({ children }) {
                       alt={item.name}
                       onError={(e) => {
                         e.currentTarget.onerror = null;
-                        e.currentTarget.src = '/images/brand/yebaz-logo.svg';
+                        e.currentTarget.src = '/images/brand/yebaz-logo.jpg';
                       }}
                       className="w-20 h-24 rounded-xl object-cover bg-slate-100 shrink-0"
                     />

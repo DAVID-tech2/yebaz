@@ -79,55 +79,55 @@ export const defaultSettings = {
       primaryCtaLink: '/shop',
       secondaryCtaLabel: 'Visit Showroom',
       secondaryCtaLink: '/contact',
-      image: '/images/shirts/ybz-sh-01.png'
+      image: '/images/brand/ceo-hero.png'
     },
     {
       id: 'slide-2',
-      eyebrow: 'SHIRTS & LINEN',
-      title: 'Crisp Fits From Desk to Dinner.',
+      eyebrow: 'OUTERWEAR DROP',
+      title: 'Clean White Denim & Smart Layers.',
       subtitle:
-        'Breathable linen camp-collars, oxford button-downs, and textured long-sleeve checks.',
-      primaryCtaLabel: 'Explore Shirts',
-      primaryCtaLink: '/shop?category=Shirts',
+        'Structured jackets, wide-stripe quarter-zips, and cable-knit vests built for Kampala evenings.',
+      primaryCtaLabel: 'Explore Jackets',
+      primaryCtaLink: '/shop?category=Sweaters%20%26%20Jackets',
       secondaryCtaLabel: 'View New Arrivals',
       secondaryCtaLink: '/shop?sort=newest',
-      image: '/images/shirts/ybz-sh-03.png'
+      image: '/images/featured/ybz-new-25.jpg'
     },
     {
       id: 'slide-3',
-      eyebrow: 'POLOS & TEES',
-      title: 'Heavyweight Tees & Clean Stripes.',
+      eyebrow: 'SIGNATURE SHIRTS',
+      title: 'Crisp Fits From Desk to Dinner.',
       subtitle:
-        'Effortless everyday staples cut for comfort, structure, and clean layering.',
-      primaryCtaLabel: 'Shop Polos & Tees',
-      primaryCtaLink: '/shop?category=Polos%20%26%20Tees',
+        'Mandarin color-block shirts, breathable pure linen, and classic oxfords in S–XXL.',
+      primaryCtaLabel: 'Shop Shirts',
+      primaryCtaLink: '/shop?category=Shirts',
       secondaryCtaLabel: 'Top Selling',
       secondaryCtaLink: '/shop?sort=featured',
-      image: '/images/polos-tees/ybz-pt-01.jpg'
+      image: '/images/featured/ybz-new-15.jpg'
     },
     {
       id: 'slide-4',
-      eyebrow: 'FOOTWEAR DROP',
-      title: 'Loafers & Runners That Anchor the Fit.',
+      eyebrow: 'STREETWEAR ESSENTIALS',
+      title: 'Bold Stripes & Elevated Knitwear.',
       subtitle:
-        'Pebbled leather penny loafers, derby shoes, and suede runner sneakers in EU 40–45.',
-      primaryCtaLabel: 'Shop Footwear',
-      primaryCtaLink: '/shop?category=Footwear',
-      secondaryCtaLabel: 'Size Guide',
-      secondaryCtaLink: '/shop?category=Footwear',
-      image: '/images/footwear/ybz-fw-01.png'
+        'Monochrome quarter-zips, cargo joggers, and crisp essentials ready to wear daily.',
+      primaryCtaLabel: 'Shop Collection',
+      primaryCtaLink: '/shop?sort=newest',
+      secondaryCtaLabel: 'Shop Bottoms',
+      secondaryCtaLink: '/shop?category=Bottoms',
+      image: '/images/featured/ybz-new-11.jpg'
     },
     {
       id: 'slide-5',
-      eyebrow: 'OUTERWEAR & ACCESSORIES',
-      title: 'Finish Every Look With Intention.',
+      eyebrow: 'FOUNDER PICK · YEBAZ',
+      title: 'Clean Knit Polos & Everyday Tees.',
       subtitle:
-        'Lightweight jackets, knitwear, belts, and everyday accessories ready for Kampala.',
-      primaryCtaLabel: 'Browse Accessories',
-      primaryCtaLink: '/shop?category=Accessories',
-      secondaryCtaLabel: 'Shop Outerwear',
-      secondaryCtaLink: '/shop?category=Sweaters%20%26%20Jackets',
-      image: '/images/sweaters-jackets/ybz-sj-01.png'
+        'Handpicked staples worn and curated by the Yebaz team at Kooki Tower Shop 417.',
+      primaryCtaLabel: 'Shop Polos & Tees',
+      primaryCtaLink: '/shop?category=Polos%20%26%20Tees',
+      secondaryCtaLabel: 'Our Story',
+      secondaryCtaLink: '/about',
+      image: '/images/brand/ceo-knit-polo.png'
     }
   ],
   promoBanners: [
@@ -135,28 +135,28 @@ export const defaultSettings = {
       id: 'promo-1',
       eyebrow: 'SMART-CASUAL',
       title: 'Shirt Rotation',
-      description: 'Linen blends, oxfords, and modern checks built for everyday versatility.',
+      description: 'Pure linen, oxfords, and standout mandarin collars for everyday versatility.',
       ctaLabel: 'Shop Shirts',
       ctaLink: '/shop?category=Shirts',
-      image: '/images/shirts/ybz-sh-05.png'
+      image: '/images/featured/ybz-new-16.jpg'
     },
     {
       id: 'promo-2',
-      eyebrow: 'STREETWEAR',
-      title: 'Polos & Tees',
-      description: 'Clean graphic and striped crew necks designed for effortless off-duty fits.',
-      ctaLabel: 'Shop Tees',
-      ctaLink: '/shop?category=Polos%20%26%20Tees',
-      image: '/images/polos-tees/ybz-pt-03.jpg'
+      eyebrow: 'OUTERWEAR',
+      title: 'Denim & Quarter-Zips',
+      description: 'Structured white denim jackets and wide-stripe pullovers made to stand out.',
+      ctaLabel: 'Shop Outerwear',
+      ctaLink: '/shop?category=Sweaters%20%26%20Jackets',
+      image: '/images/featured/ybz-new-12.jpg'
     },
     {
       id: 'promo-3',
-      eyebrow: 'FOOTWEAR',
-      title: 'Step Up Daily',
-      description: 'From pebbled penny loafers to sleek leather and suede runners.',
-      ctaLabel: 'Shop Shoes',
-      ctaLink: '/shop?category=Footwear',
-      image: '/images/footwear/ybz-fw-02.png'
+      eyebrow: 'BOTTOMS',
+      title: 'Cargos & Essentials',
+      description: 'Olive cargo joggers, acid-wash jeans, and clean twill shorts.',
+      ctaLabel: 'Shop Bottoms',
+      ctaLink: '/shop?category=Bottoms',
+      image: '/images/featured/ybz-new-02.jpg'
     }
   ],
   about: {
@@ -165,8 +165,8 @@ export const defaultSettings = {
       'Yebaz is an independent men’s clothing destination located at Kooki Tower (opposite CPS), Level 4, Shop 417 in the heart of Kampala. We focus strictly on clean casual, smart-casual, and streetwear—no stiff formality, just well-made shirts, heavyweight tees, knitwear, crisp bottoms, versatile footwear, and everyday accessories.',
     mission:
       'To give Ugandan men straightforward access to dependable fits, honest UGX pricing, fast Kampala delivery, and direct human support—both online and in-store.',
-    showroomImagePrimary: '/images/shirts/ybz-sh-02.png',
-    showroomImageSecondary: '/images/footwear/ybz-fw-04.png'
+    showroomImagePrimary: '/images/brand/ceo-black-tee.png',
+    showroomImageSecondary: '/images/brand/ceo-knit-polo.png'
   }
 };
 

@@ -22,8 +22,8 @@ import { useAuth } from './AuthContext.jsx';
 const StoreContext = createContext(null);
 
 const LS_KEYS = {
-  products: 'yebaz_products_v1',
-  settings: 'yebaz_settings_v1',
+  products: 'yebaz_products_v2',
+  settings: 'yebaz_settings_v2',
   orders: 'yebaz_orders_v1',
   blog: 'yebaz_blog_v1',
   messages: 'yebaz_messages_v1',

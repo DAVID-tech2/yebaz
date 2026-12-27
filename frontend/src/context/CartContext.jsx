@@ -71,7 +71,7 @@ export function CartProvider({ children }) {
           name: product.name,
           category: product.category,
           priceUgx: Number(product.priceUgx || 0),
-          image: product.image_urls?.[0] || '/images/brand/yebaz-logo.svg',
+          image: product.image_urls?.[0] || '/images/brand/yebaz-logo.jpg',
           size: chosenSize,
           color: chosenColor,
           qty: Math.max(1, qty)

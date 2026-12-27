@@ -407,7 +407,7 @@ export default function Checkout() {
                     alt={item.name}
                     onError={(e) => {
                       e.currentTarget.onerror = null;
-                      e.currentTarget.src = '/images/brand/yebaz-logo.svg';
+                      e.currentTarget.src = '/images/brand/yebaz-logo.jpg';
                     }}
                     className="w-14 h-16 rounded-xl object-cover bg-slate-200 shrink-0"
                   />

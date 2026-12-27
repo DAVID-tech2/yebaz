@@ -52,7 +52,7 @@ export default function ProductDetail() {
     );
   }
 
-  const images = product.image_urls?.length ? product.image_urls : ['/images/brand/yebaz-logo.svg'];
+  const images = product.image_urls?.length ? product.image_urls : ['/images/brand/yebaz-logo.jpg'];
   const wishlisted = isWishlisted(product.id);
   const hasDiscount = Number(product.regularPriceUgx || 0) > Number(product.priceUgx || 0);
 
@@ -84,7 +84,7 @@ export default function ProductDetail() {
               alt={product.name}
               onError={(e) => {
                 e.currentTarget.onerror = null;
-                e.currentTarget.src = '/images/brand/yebaz-logo.svg';
+                e.currentTarget.src = '/images/brand/yebaz-logo.jpg';
               }}
               className="w-full h-full object-cover"
             />
@@ -105,7 +105,7 @@ export default function ProductDetail() {
                     alt={`${product.name} view ${i + 1}`}
                     onError={(e) => {
                       e.currentTarget.onerror = null;
-                      e.currentTarget.src = '/images/brand/yebaz-logo.svg';
+                      e.currentTarget.src = '/images/brand/yebaz-logo.jpg';
                     }}
                     className="w-full h-full object-cover"
                   />

@@ -29,7 +29,7 @@ export default function ProductCard({ product }) {
             loading="lazy"
             onError={(e) => {
               e.currentTarget.onerror = null;
-              e.currentTarget.src = '/images/brand/yebaz-logo.svg';
+              e.currentTarget.src = '/images/brand/yebaz-logo.jpg';
             }}
             className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
           />

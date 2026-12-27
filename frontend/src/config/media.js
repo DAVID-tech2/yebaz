@@ -6,7 +6,7 @@ const CLOUDINARY_CLOUD_NAME = import.meta.env.VITE_CLOUDINARY_CLOUD_NAME || '';
 const CLOUDINARY_UPLOAD_PRESET = import.meta.env.VITE_CLOUDINARY_UPLOAD_PRESET || '';
 
 export function resolveMediaUrl(url) {
-  if (!url) return '/images/brand/yebaz-logo.svg';
+  if (!url) return '/images/brand/yebaz-logo.jpg';
   if (/^https?:\/\//i.test(url) || url.startsWith('data:')) return url;
   // ONLY rewrite local /images/ paths when VITE_USE_IMAGEKIT_FOR_LOCAL=true
   if (url.startsWith('/images/') && USE_IMAGEKIT_FOR_LOCAL && IMAGEKIT_URL_ENDPOINT) {

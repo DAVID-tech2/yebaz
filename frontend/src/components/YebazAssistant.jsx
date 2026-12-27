@@ -75,7 +75,7 @@ function localFallbackReply(query, products, settings) {
       category: p.category,
       priceUgx: p.priceUgx,
       inStock: p.inStock,
-      image: p.image_urls?.[0] || '/images/brand/yebaz-logo.svg'
+      image: p.image_urls?.[0] || '/images/brand/yebaz-logo.jpg'
     }))
   };
 }
@@ -300,7 +300,7 @@ export default function YebazAssistant() {
                               alt={prod.name}
                               onError={(e) => {
                                 e.currentTarget.onerror = null;
-                                e.currentTarget.src = '/images/brand/yebaz-logo.svg';
+                                e.currentTarget.src = '/images/brand/yebaz-logo.jpg';
                               }}
                               className="w-11 h-12 rounded-lg object-cover bg-slate-100 shrink-0"
                             />

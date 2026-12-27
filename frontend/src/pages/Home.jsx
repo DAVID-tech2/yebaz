@@ -62,7 +62,7 @@ export default function Home() {
       return {
         name: cat,
         count,
-        image: sample?.image_urls?.[0] || '/images/brand/yebaz-logo.svg'
+        image: sample?.image_urls?.[0] || '/images/brand/yebaz-logo.jpg'
       };
     });
   }, [products]);
@@ -163,18 +163,22 @@ export default function Home() {
 
             {/* 4:5 Framed Image */}
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
-              <div className="w-full max-w-[360px] aspect-[4/5] rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-900 relative">
+              <div className="w-full max-w-[360px] aspect-[4/5] rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl bg-gradient-to-b from-slate-800 via-slate-900 to-slate-950 relative">
                 <img
                   key={currentSlide.image}
                   src={resolveMediaUrl(currentSlide.image)}
                   alt={currentSlide.title}
                   onError={(e) => {
                     e.currentTarget.onerror = null;
-                    e.currentTarget.src = '/images/brand/yebaz-logo.svg';
+                    e.currentTarget.src = '/images/brand/yebaz-logo.jpg';
                   }}
-                  className="w-full h-full object-cover object-center transition-transform duration-500 hover:scale-105"
+                  className={`w-full h-full transition-transform duration-500 hover:scale-105 ${
+                    String(currentSlide.image || '').includes('/brand/ceo-')
+                      ? 'object-contain object-bottom pt-4'
+                      : 'object-cover object-center'
+                  }`}
                 />
-                <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-slate-950/75 to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-slate-950/60 to-transparent pointer-events-none" />
               </div>
             </div>
           </div>
@@ -235,7 +239,7 @@ export default function Home() {
                 loading="lazy"
                 onError={(e) => {
                   e.currentTarget.onerror = null;
-                  e.currentTarget.src = '/images/brand/yebaz-logo.svg';
+                  e.currentTarget.src = '/images/brand/yebaz-logo.jpg';
                 }}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
@@ -316,7 +320,7 @@ export default function Home() {
                 loading="lazy"
                 onError={(e) => {
                   e.currentTarget.onerror = null;
-                  e.currentTarget.src = '/images/brand/yebaz-logo.svg';
+                  e.currentTarget.src = '/images/brand/yebaz-logo.jpg';
                 }}
                 className="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-500"
               />
@@ -367,26 +371,26 @@ export default function Home() {
       <section className="bg-slate-900 text-white py-16">
         <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
           <div className="grid grid-cols-2 gap-4">
-            <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-slate-800">
+            <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-gradient-to-b from-slate-700 via-slate-800 to-slate-900 border border-slate-700/60">
               <img
                 src={resolveMediaUrl(settings.about.showroomImagePrimary)}
-                alt="Yebaz curated menswear"
+                alt="Yebaz Founder & CEO"
                 onError={(e) => {
                   e.currentTarget.onerror = null;
-                  e.currentTarget.src = '/images/brand/yebaz-logo.svg';
+                  e.currentTarget.src = '/images/brand/yebaz-logo.jpg';
                 }}
-                className="w-full h-full object-cover"
+                className="w-full h-full object-contain object-bottom pt-3"
               />
             </div>
-            <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-slate-800 mt-8">
+            <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-gradient-to-b from-slate-700 via-slate-800 to-slate-900 border border-slate-700/60 mt-8">
               <img
                 src={resolveMediaUrl(settings.about.showroomImageSecondary)}
-                alt="Yebaz footwear collection"
+                alt="Yebaz Founder & CEO — Knit Polo"
                 onError={(e) => {
                   e.currentTarget.onerror = null;
-                  e.currentTarget.src = '/images/brand/yebaz-logo.svg';
+                  e.currentTarget.src = '/images/brand/yebaz-logo.jpg';
                 }}
-                className="w-full h-full object-cover"
+                className="w-full h-full object-contain object-bottom pt-3"
               />
             </div>
           </div>

@@ -28,15 +28,15 @@ export default function About() {
             </p>
           </div>
           <div className="lg:col-span-5">
-            <div className="aspect-[4/5] max-w-sm mx-auto rounded-3xl overflow-hidden border border-slate-700 bg-slate-900">
+            <div className="aspect-[4/5] max-w-sm mx-auto rounded-3xl overflow-hidden border border-slate-700 bg-gradient-to-b from-slate-800 via-slate-900 to-slate-950 shadow-2xl">
               <img
-                src={resolveMediaUrl(settings.about.showroomImagePrimary)}
-                alt="Yebaz Showroom"
+                src={resolveMediaUrl('/images/brand/ceo-hero.png')}
+                alt="Yebaz Founder & CEO"
                 onError={(e) => {
                   e.currentTarget.onerror = null;
-                  e.currentTarget.src = '/images/brand/yebaz-logo.svg';
+                  e.currentTarget.src = '/images/brand/yebaz-logo.jpg';
                 }}
-                className="w-full h-full object-cover"
+                className="w-full h-full object-contain object-bottom pt-4"
               />
             </div>
           </div>
@@ -87,7 +87,7 @@ export default function About() {
                 alt={`Yebaz look ${i + 1}`}
                 onError={(e) => {
                   e.currentTarget.onerror = null;
-                  e.currentTarget.src = '/images/brand/yebaz-logo.svg';
+                  e.currentTarget.src = '/images/brand/yebaz-logo.jpg';
                 }}
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
               />

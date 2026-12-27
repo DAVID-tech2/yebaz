@@ -89,7 +89,7 @@ export function AuthProvider({ children }) {
         name: name || 'Yebaz Customer',
         email,
         phone: phone || '',
-        role: email?.toLowerCase().includes('admin') ? 'admin' : 'customer',
+        role: email?.toLowerCase() === 'admin@yebazug.com' ? 'admin' : 'customer',
         addresses: [],
         createdAt: new Date().toISOString()
       };
@@ -126,7 +126,7 @@ export function AuthProvider({ children }) {
         name: email?.toLowerCase().includes('admin') ? 'Yebaz Admin' : 'Yebaz Customer',
         email,
         phone: '+256 789 263 316',
-        role: email?.toLowerCase().includes('admin') ? 'admin' : 'customer',
+        role: email?.toLowerCase() === 'admin@yebazug.com' ? 'admin' : 'customer',
         addresses: []
       };
       localStorage.setItem(LOCAL_USER_KEY, JSON.stringify(demo));
@@ -214,7 +214,10 @@ export function AuthProvider({ children }) {
     setProfile((prev) => ({ ...(prev || {}), ...allowed, updatedAt: new Date() }));
   }
 
-  const isAdmin = profile?.role === 'admin';
+  const ADMIN_EMAILS = ['admin@yebazug.com'];
+  const isAdmin =
+    profile?.role === 'admin' ||
+    ADMIN_EMAILS.includes(String(user?.email || profile?.email || '').toLowerCase());
 
   return (
     <AuthContext.Provider

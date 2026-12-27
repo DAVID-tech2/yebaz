@@ -63,7 +63,7 @@ export default function Auth() {
       <div className="bg-white rounded-3xl border border-slate-200 shadow-lg p-6 sm:p-8">
         <div className="text-center mb-6">
           <img
-            src="/images/brand/yebaz-logo.svg"
+            src="/images/brand/yebaz-logo.jpg"
             alt="Yebaz"
             className="w-12 h-12 rounded-2xl mx-auto mb-3"
           />

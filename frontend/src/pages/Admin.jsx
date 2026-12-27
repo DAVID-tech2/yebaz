@@ -201,7 +201,7 @@ export default function Admin() {
       inStock: Number(editingProduct.stock || 0) > 0,
       image_urls: editingProduct.image_urls?.length
         ? editingProduct.image_urls
-        : ['/images/brand/yebaz-logo.svg']
+        : ['/images/brand/yebaz-logo.jpg']
     });
     setEditingProduct(null);
     showToast('Product saved.');
@@ -227,7 +227,7 @@ export default function Admin() {
     <div className="flex flex-col h-full bg-slate-950 text-slate-200">
       <div className="p-5 border-b border-slate-800 flex items-center justify-between">
         <div className="flex items-center gap-2.5">
-          <img src="/images/brand/yebaz-logo.svg" alt="Yebaz" className="w-8 h-8 rounded-lg" />
+          <img src="/images/brand/yebaz-logo.jpg" alt="Yebaz" className="w-8 h-8 rounded-lg" />
           <div>
             <p className="font-extrabold text-white text-sm leading-none">YEBAZ ADMIN</p>
             <p className="text-[10px] text-sky-400 font-semibold mt-0.5">Kooki Tower Studio</p>
@@ -355,7 +355,7 @@ export default function Admin() {
                         sizes: ['S', 'M', 'L', 'XL', 'XXL'],
                         colors: [{ name: 'Black', hex: '#0F172A' }],
                         description: '',
-                        image_urls: ['/images/brand/yebaz-logo.svg'],
+                        image_urls: ['/images/brand/yebaz-logo.jpg'],
                         featured: false,
                         topSelling: false,
                         isNew: true
@@ -529,7 +529,7 @@ export default function Admin() {
                         sizes: ['S', 'M', 'L', 'XL', 'XXL'],
                         colors: [{ name: 'Black', hex: '#0F172A' }],
                         description: '',
-                        image_urls: ['/images/brand/yebaz-logo.svg'],
+                        image_urls: ['/images/brand/yebaz-logo.jpg'],
                         featured: false,
                         topSelling: false,
                         isNew: true
@@ -693,7 +693,7 @@ export default function Admin() {
                               alt={p.name}
                               onError={(e) => {
                                 e.currentTarget.onerror = null;
-                                e.currentTarget.src = '/images/brand/yebaz-logo.svg';
+                                e.currentTarget.src = '/images/brand/yebaz-logo.jpg';
                               }}
                               className="w-10 h-12 rounded-lg object-cover bg-slate-100 shrink-0"
                             />
@@ -933,7 +933,7 @@ export default function Admin() {
                             primaryCtaLink: '/shop',
                             secondaryCtaLabel: 'Contact Us',
                             secondaryCtaLink: '/contact',
-                            image: '/images/brand/yebaz-logo.svg'
+                            image: '/images/brand/yebaz-logo.jpg'
                           }
                         ]
                       }))

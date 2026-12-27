@@ -1,4 +1,5 @@
 import rawProducts from './rawProducts.json';
+import { newYebazProducts } from './newProducts.js';
 
 export const YEBAZ_CATEGORIES = [
   'Shirts',
@@ -9,7 +10,9 @@ export const YEBAZ_CATEGORIES = [
   'Accessories'
 ];
 
-export const seedProducts = rawProducts.map((item, idx) => {
+export const seedProducts = [
+  ...newYebazProducts,
+  ...rawProducts.map((item, idx) => {
   const category = YEBAZ_CATEGORIES.includes(item.category) ? item.category : 'Shirts';
   const isFootwear = category === 'Footwear';
   const isAccessory = category === 'Accessories';
@@ -64,8 +67,9 @@ export const seedProducts = rawProducts.map((item, idx) => {
     isNew,
     image_urls: Array.isArray(item.image_urls) && item.image_urls.length > 0
       ? item.image_urls
-      : ['/images/brand/yebaz-logo.svg']
+      : ['/images/brand/yebaz-logo.jpg']
   };
-});
+})
+];
 
 export default seedProducts;
